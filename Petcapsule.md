@@ -1,3 +1,3 @@
 # Petcapsule
-[Asiakasprofiili 1](asiakasprofiili1)
+[Asiakasprofiilit](asiakasprofiilit)
 [Tästä takaisin](home)
