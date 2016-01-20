@@ -18,8 +18,8 @@ Salattu/Julkinen
 ### Oikeudet
 
 Kuka omistaa dokumentin?
-
-Kaapo ja muut :dancer: 
+k3rm1t :frog: 
+PeteKidHUB :dancer: 
 
 ## Sisältö
 
