@@ -1,3 +1,3 @@
 # Welcome to the tts0s100 wiki!
-School project locates here!``
+School project locates here!![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
 *Pet capsule
