@@ -6,4 +6,4 @@ School project locates here!![](https://openclipart.org/image/300px/svg_to_png/9
 |eka| |toka| |kolmas|
 |:--:|:--:|:--:||:--:|
 | a |b  |  c|[Tästä toiselle sivuille](tokasivu)|
-|a  |b  |  c|[Tästä petcapsuleen](Petcapsule)
+|a  |b  |  c|[Tästä petcapsuleen](Petcapsule)|
