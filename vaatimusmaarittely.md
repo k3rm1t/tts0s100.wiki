@@ -61,7 +61,7 @@ Sisällysluettelo ?
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
+![](https://www.lucidchart.com/publicSegments/view/3c02a3e0-9278-4812-8891-c4d38f4c79b7/image.png)
 
 ### Sidosryhmät (Stakeholders)
 
