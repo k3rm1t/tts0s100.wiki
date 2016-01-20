@@ -82,7 +82,7 @@ Sidosryhmät (esimerkkejä)
 * Snake Consulting Oy, kilpailija
 * [https://www.lucidchart.com/publicSegments/view/3c02a3e0-9278-4812-8891-c4d38f4c79b7/image.png](Sidosryhmät)
 Tunnistetut asiakasprofiilit 
-
+![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 ## Asiakasprofiilit (Customer Profiles)
 
 Esimerkkejä! korvatkaa
@@ -100,8 +100,8 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 
 ## Sidosryhmäkartta (Stakeholder map)
+![](https://www.lucidchart.com/publicSegments/view/6978d762-3b1c-4d05-a028-96b42b1257e9/image.png)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
