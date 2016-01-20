@@ -80,7 +80,7 @@ Sidosryhmät (esimerkkejä)
 * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
 * Bad Man, kiusantekijä
 * Snake Consulting Oy, kilpailija
-[https://www.lucidchart.com/publicSegments/view/3c02a3e0-9278-4812-8891-c4d38f4c79b7/image.png](Sidosryhmät)
+* [https://www.lucidchart.com/publicSegments/view/3c02a3e0-9278-4812-8891-c4d38f4c79b7/image.png](Sidosryhmät)
 Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
