@@ -5,6 +5,6 @@ School project locates here!![](https://openclipart.org/image/300px/svg_to_png/9
 * Pet capsule
 [Tästä toiselle sivuille](tokasivu)
 | eka | toka | kolmas | neljäs |
-| :--: | :--: | :--: | :--: |
+| :--: | :--: | :--: | :--: | :--: |
 | a | b | c | [Tästä toiselle sivuille](tokasivu) |
 | a | b | c | [Tästä petcapsuleen](Petcapsule) |
