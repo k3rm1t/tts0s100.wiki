@@ -2,3 +2,4 @@
 ## Sofware Design and Testing
 School project locates here!![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
 * Pet capsule
+[Tästä toiselle sivulle](tokasivu)
