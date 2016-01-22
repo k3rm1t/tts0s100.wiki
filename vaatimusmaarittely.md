@@ -21,7 +21,7 @@ Kuka omistaa dokumentin?
 
 k3rm1t :frog: 
 
-PeteKidHUB :dolphin:  
+peteKidHUB :dolphin:  
 
 samijussinmaki :poodle:
 ## Sisältö
