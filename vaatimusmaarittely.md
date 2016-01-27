@@ -110,7 +110,8 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 ![](https://www.lucidchart.com/publicSegments/view/5cd04d52-338e-4f40-905f-c93856399efb/image.png)
 ### Tapaus: Tuote ostetaan Marketista
 ![](https://www.lucidchart.com/publicSegments/view/0bc4294b-f805-4635-a421-0ff26be04d8d/image.png)
-
+### Tapaus: Videopuhelu
+![](https://www.lucidchart.com/publicSegments/view/13f6d447-997d-4cb5-9757-3ba8998397ab/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
