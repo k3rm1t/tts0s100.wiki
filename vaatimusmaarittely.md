@@ -211,7 +211,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Käyttöönotto](Käyttööotto)
+   * [Käyttöönotto1](Käyttööotto1)
+   * [Käyttöönotto2](Käyttööotto2)
+   * [Käyttöönotto3](Käyttööotto3)
 
 ### Käyttötapaus 3
 
