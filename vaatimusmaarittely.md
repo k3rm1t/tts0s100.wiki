@@ -211,7 +211,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](Käyttötapaus2)
+   * [Käyttöönotto](Käyttööotto)
 
 ### Käyttötapaus 3
 
