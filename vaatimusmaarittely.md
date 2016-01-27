@@ -103,7 +103,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 
 ## Sidosryhmäkartta (Stakeholder map)
-![](https://www.lucidchart.com/publicSegments/view/6978d762-3b1c-4d05-a028-96b42b1257e9/image.png)
+![](https://www.lucidchart.com/publicSegments/view/3c02a3e0-9278-4812-8891-c4d38f4c79b7/image.png)
 
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
@@ -358,4 +358,3 @@ Toiminnallisuudet ja toteuttamisjärjestys
 # Lähteitä
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-
