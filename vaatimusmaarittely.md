@@ -199,6 +199,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
+![Käytttapaus]()
 
 ### Tärkeimmät käyttötapaukset kuvana
 
