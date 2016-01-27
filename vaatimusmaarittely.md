@@ -108,6 +108,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 ## Sidosryhmäkartta (Stakeholder map)
 ![](https://www.lucidchart.com/publicSegments/view/5cd04d52-338e-4f40-905f-c93856399efb/image.png)
+![](https://www.lucidchart.com/publicSegments/view/0bc4294b-f805-4635-a421-0ff26be04d8d/image.png)
 
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
