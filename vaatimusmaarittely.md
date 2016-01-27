@@ -13,7 +13,7 @@ Dokumentin versionumero 1.A
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen - Dokumentin sisältöä saa käyttää lupaa vastaan.
 
 ### Oikeudet
 
@@ -31,10 +31,14 @@ Sisällysluettelo ?
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
+  * Mikä on tämän dokumentin tehtävä?
+     Tässä dokumentissa käsitellään PetcapsuleOy:n tulevaisuutta 
+  * Mihin se liittyy? 
+     Avainsanoja: Pet, Capsule, Vaatimusmäärittely, Palvelumuotoilu, Kermit
   * Tärkeätä tietää
+     Tänne Deatlineja yms.
   * Oleellista lukijalle ?
+     Käyttö kielletty muilta Kyberiläisiltä!!!
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
