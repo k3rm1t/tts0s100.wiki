@@ -5,3 +5,4 @@
 * 36-vuotias
 * Mahdollinen yrittäjä
  * Oma tila joka tyhjillään 
+* Eettisyys tärkeää...
