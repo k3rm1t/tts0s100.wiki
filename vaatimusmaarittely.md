@@ -32,13 +32,13 @@ Sisällysluettelo ?
 ## Johdatus
 
   * Mikä on tämän dokumentin tehtävä?
-     Tässä dokumentissa käsitellään PetcapsuleOy:n tulevaisuutta 
+     * Tässä dokumentissa käsitellään PetcapsuleOy:n tulevaisuutta 
   * Mihin se liittyy? 
-     Avainsanoja: Pet, Capsule, Vaatimusmäärittely, Palvelumuotoilu, Kermit
+     * Avainsanoja: Pet, Capsule, Vaatimusmäärittely, Palvelumuotoilu, Kermit
   * Tärkeätä tietää
-     Tänne Deatlineja yms.
+     * Tänne Deatlineja yms.
   * Oleellista lukijalle ?
-     Käyttö kielletty muilta Kyberiläisiltä!!!
+     * Käyttö kielletty muilta Kyberiläisiltä!!!
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
