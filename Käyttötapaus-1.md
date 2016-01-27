@@ -20,9 +20,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	k3rm1t
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 27.01.2016 / Versio	1.0
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
