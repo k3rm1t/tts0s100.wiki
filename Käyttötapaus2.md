@@ -21,10 +21,13 @@ Käyttötapauksen kuvaus
 ## Kausaus/käyttöönotto
 ### Askel1
 * Avataan paketti
+
 ### Askel2
 * Luetaan käyttöohjeiden - QuickSTART
+
 ### Askel3
 * Raaputetaan esiin laitteen ID
+
 ### Askel4
 * Identifiointiin käytettävä ID pistetään talteen
 
