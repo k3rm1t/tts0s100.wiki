@@ -199,7 +199,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
-![Käytttapaus](kayttotapaus)
+
 
 ### Tärkeimmät käyttötapaukset kuvana
 
@@ -207,7 +207,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Rekisteröityminen](Käyttötapaus 1)
 
 ### Käyttötapaus 2
 
