@@ -26,25 +26,20 @@ Käyttötapauksen kuvaus
 * Luetaan käyttöohjeiden - QuickSTART
 
 ### Askel3
-* Raaputetaan esiin laitteen ID
+* Asennetaan HUB ja WEB-CAM paikoilleen
 
 ### Askel4
+* Raaputetaan esiin laitteen ID
+
+### Askel5
 * Identifiointiin käytettävä ID pistetään talteen
 
-5
-Poikkeukset
+### Poikkeukset
+* Asiakas raaputtaa liian kiihkeästi, jolloin ID muuttuu tunnistamattomaksi --> yhteys Tukeen ja uusi ID
+* Asiakas hävittää ID:n epähuomiossa --> ID paikkaan josta se on helppo huoimata, muuten yhteys Tukeen
 
-P1
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla. HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön.
+## Lopputulos
+* Asikas saa haltuunsa ID:n jolla hän voi identifioida tuotteesa verkossa (tuote muuten käyttövalmis)
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-P2
-Lopputulos
-
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä. Muut vaatimukset v1 Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi. Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek. v2
-v3
-
-Käyttötiheys Kuvataan, kuinka usein käyttötapausta suoritetaan..
-
-Esim. Muutoksia tehdään n.100/päivässä
+## Käyttötiheys: 
+*aina kun asiakas ostaa uuden tuotteen ja kantaa sen kotiin
