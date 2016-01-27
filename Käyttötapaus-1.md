@@ -20,8 +20,9 @@ Yleiskuvaus
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	k3rm1t
+###Laatija	
 
+  * k3rm1t
   * 27.01.2016 / Versio	1.0
   * Prosessi
     * Ruoan annostelu
