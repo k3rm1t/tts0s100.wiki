@@ -9,11 +9,11 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## KÄYTTÖTAPAUKSEN NIMI
+### Ruoan annostelija
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
+Yleiskuvaus
+* Käyttäjä annostelee itse ruoan laitteeseen joka annostelee sen lemmikille.
 ## Kuva
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
@@ -23,7 +23,8 @@ Alkuperäinen lähde: wikipedia.org
 ###Laatija	k3rm1t
 
   * 27.01.2016 / Versio	1.0
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
+  * Prosessi
+    * Ruoan annostelu
   * Esim. Asiakastietojen käsittelyprosessi.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
@@ -34,7 +35,11 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
+  * Järjestelmä tietää annosteltavan ruoan määrän(osaa siis annostella tarvittavan määrän ruokaa.
+  * Järjestelmä tarvitsee vain annoksen määrän
+     * Laitteen omistaja huolehtii että säiliössä on tarpeeksi ruokaa. 
+  * Järjestelmä on lepotilassa kunnes se aktivoidaan.
+  Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ### Käyttötapauksen kuvaus
@@ -49,6 +54,8 @@ Alkuperäinen lähde: wikipedia.org
 ### Poikkeukset
  
    * P1	
+     * Säiliössä ei ole tarpeeksi ruokaa.
+       * Järjestelmä ilmoittaa käyttäjälle.
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
@@ -57,8 +64,12 @@ Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, jo
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
   * P2	
+    * Järjestelmässä tapahtuu virhe, eikä ruokaa annostella.
+      * Käyttäjä voi tarkistaa videolla tai kuvalla onko ruoka mennyt kuppiin jo ei tule ilmoitusta.
 	
 ### Lopputulos	
+
+Lemmikki saa ruoan ja tiedot ovat päivittyneet laitteelle sekä pilveen
 
 Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
 Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
