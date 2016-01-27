@@ -211,7 +211,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Salasanan vaihto](Käyttötapaus2)
 
 ### Käyttötapaus 3
 
