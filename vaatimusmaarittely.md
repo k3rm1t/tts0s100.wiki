@@ -9,7 +9,7 @@ tv:NarsuMan
 
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.A
 
 ### Materiaalin luokittelu
 
@@ -17,7 +17,7 @@ Salattu/Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Tämän dokumentin oikeuksia hallitsee seuraavat henkilöt:
 
 k3rm1t :frog: 
 
