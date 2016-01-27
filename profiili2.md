@@ -4,4 +4,4 @@
 
 * 36-vuotias
 * Mahdollinen yrittäjä
-** Oma tila joka tyhjillään 
+ * Oma tila joka tyhjillään 
