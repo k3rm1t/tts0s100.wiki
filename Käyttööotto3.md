@@ -18,28 +18,29 @@ Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, m
 Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 Käyttötapauksen kuvaus
 
-## Kausaus/käyttöönotto
+## Nouto Mustin-Tarvike puodista
 ### Askel1
-* Avataan paketti
+* Mennään lähimpään eläin markettiin
 
 ### Askel2
-* Luetaan käyttöohjeiden - QuickSTART
+* Valitaan halutunlainen PetCapsule-setti hyllystä (myös mahdolliset lisäosat: Giljotiini, ruokintamaatti)
 
 ### Askel3
-* Asennetaan HUB ja WEB-CAM paikoilleen
+* Suuressa paketissa on PYÖRÄT! Se on helppo kelkkoa kassalle
 
 ### Askel4
-* Raaputetaan esiin laitteen ID
+* Toute myydään (Takuutiedot, Alekupongit yms. PetCapsule tietokantaan)
 
 ### Askel5
-* Identifiointiin käytettävä ID pistetään talteen
+* PetCapsule tukihenkilö auttaa tuotteen autolle ja antaa pienen breefin tuotteen käyttöö otosta - Asiakas on tyytyväinen saamaansa palveluu - JEE
 
 ### Poikkeukset
-* Asiakas raaputtaa liian kiihkeästi, jolloin ID muuttuu tunnistamattomaksi --> yhteys Tukeen ja uusi ID
-* Asiakas hävittää ID:n epähuomiossa --> ID paikkaan josta se on helppo huoimata, muuten yhteys Tukeen
+* Marketissa pitää AINA olla jokin PetCapsule-perehdytyksen käynyt myyjä tahi tukihenkilö
+* Tuki henkilö samoaa säännöllisesti hyllyjä ja ilmoittaa viallisista/vaurioituneista tuotteista eteenpäin - erityis huomio pyöriin, kantokahvoihin sekä ID-tietoihin!
+* Jos touote on loppunut hyllystä, se tilataan 2 päivässä keskusvarastolta ja asiakas saa kivan kylkiäisen
 
 ## Lopputulos
-* Asikas saa haltuunsa ID:n jolla hän voi identifioida tuotteesa verkossa (tuote muuten käyttövalmis)
+* Asikas saa tuotteen mukaansa ja on tehnyt mielestään hyvät kaupat (mielessä jo ylelliset lisäosat)
 
 ## Käyttötiheys: 
-*aina kun asiakas ostaa uuden tuotteen ja kantaa sen kotiin
+* aina kun aasiakas tulee markettiin jä päättä ostaa PetCapsule-tuoteperseeseen kuuluvan tuotteen
