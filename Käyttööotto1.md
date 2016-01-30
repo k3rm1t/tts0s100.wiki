@@ -42,4 +42,4 @@ Käyttötapauksen kuvaus
 * Asikas saa haltuunsa ID:n jolla hän voi identifioida tuotteesa verkossa (tuote muuten käyttövalmis)
 
 ## Käyttötiheys: 
-*aina kun asiakas ostaa uuden tuotteen ja kantaa sen kotiin
+* aina kun asiakas ostaa uuden tuotteen ja kantaa sen kotiin
