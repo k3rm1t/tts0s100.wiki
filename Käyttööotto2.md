@@ -18,28 +18,31 @@ Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, m
 Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 Käyttötapauksen kuvaus
 
-## Kausaus/käyttöönotto
+## PetCapsule Appin lautaus
 ### Askel1
-* Avataan paketti
+* Mennään Google Playhin ja painetaan asenna ohjelma
 
 ### Askel2
-* Luetaan käyttöohjeiden - QuickSTART
+* Odotetaan että lataus on valmis --> valitaan käynnistä ohjelma nyt
 
 ### Askel3
-* Asennetaan HUB ja WEB-CAM paikoilleen
+* Saat ilmoituken: Tervetuloa PetCapse-palveluun, paina jatka kirjautuaksesi palvelun käyttäjäksi
 
 ### Askel4
-* Raaputetaan esiin laitteen ID
+* Laitetaan omat henkilö tiedot pakollisiin kenttiin ja lopuksi laitteen mukana tullut ID-numerosarja
 
 ### Askel5
-* Identifiointiin käytettävä ID pistetään talteen
+* Saat vahvistuksen sähköpostiisi ja varmennus koodilla todennat tilisi - Palvelu on käyttövalmis!
 
 ### Poikkeukset
-* Asiakas raaputtaa liian kiihkeästi, jolloin ID muuttuu tunnistamattomaksi --> yhteys Tukeen ja uusi ID
-* Asiakas hävittää ID:n epähuomiossa --> ID paikkaan josta se on helppo huoimata, muuten yhteys Tukeen
+* Jos nettiyhteys katkeaa kesken Appin latauksen, lataus jää muistiin ja voit jatkaa siitä mihin jäit
+* Jos ID-numeroa ei jostain syystä hyväksytä, ota yhteys tukeen jolloin saat uuden valiidin ID:n
+* Jos henkilötietosi menevät v*tuilleen voi muuttaa niitä jälkikäteen OMA-Profiili osiosta
+* Jos et saa vahvistus sähköpostia 15 min kuluessa ota yhteys tukeen
+* Jos et kaikesta huolimatta pääse käyttämään palvelua ota yhteys tukeen
 
 ## Lopputulos
-* Asikas saa haltuunsa ID:n jolla hän voi identifioida tuotteesa verkossa (tuote muuten käyttövalmis)
+* Asiakkaalla on nyt PetCapsule tili sekä -App, nyt vain tutustumaan palvelun käyttöön ja pidä hauskaa!
 
 ## Käyttötiheys: 
-*aina kun asiakas ostaa uuden tuotteen ja kantaa sen kotiin
+*aina kun asiakas lataa Appin ja kirjautuu palvelun käyttäjäksi.
