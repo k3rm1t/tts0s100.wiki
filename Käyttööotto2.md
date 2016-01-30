@@ -45,4 +45,4 @@ Käyttötapauksen kuvaus
 * Asiakkaalla on nyt PetCapsule tili sekä -App, nyt vain tutustumaan palvelun käyttöön ja pidä hauskaa!
 
 ## Käyttötiheys: 
-*aina kun asiakas lataa Appin ja kirjautuu palvelun käyttäjäksi.
+* aina kun asiakas lataa Appin ja kirjautuu palvelun käyttäjäksi.
