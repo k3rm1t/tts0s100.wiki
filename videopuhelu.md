@@ -2,7 +2,7 @@ KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
 Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
-Kuva
+![](https://www.lucidchart.com/publicSegments/view/4249f840-3dcb-45f0-8b39-c7b5b9654594/image.png)
 
 # Laatijan nimi: peteKidHUB
 
