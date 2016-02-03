@@ -9,9 +9,9 @@ Asiakas kuulee tuotteesta/näkee mainoksen ja suuntaa ostoksille Mustin Tarvikep
 ## Päiväys: 27.1.16 / Versio 1.0
 ## Prosessi: Osto Marketista (Käyttöönotto)
 
-Rooli1: Asiakas
-Rooli2: Tekninen tukihenkilö
-Rooli3: Mentori - koulutuksen saanut PetCapsule asiantuntija
+* Rooli1: Asiakas
+* Rooli2: Tekninen tukihenkilö
+* Rooli3: Mentori - koulutuksen saanut PetCapsule asiantuntija
 
 
 ## Nouto Mustin-Tarvike puodista
