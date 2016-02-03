@@ -209,6 +209,8 @@ ohjelmiston osa-alueita/lohkoja?
 
    * [Rekisteröityminen](Käyttötapaus 1)
    * [Ruokinta tapaus](Ruokinta automaatin käyttö 1)
+   * [Pilveen kirjautuminen](Kirjautuminen pilveen)
+   * [Pilveen tallentaminen](Pilveen tallentaminen)
 ### Käyttötapaus 2
 
    * [Käyttöönotto1](Käyttööotto1)
