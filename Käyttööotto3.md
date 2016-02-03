@@ -10,7 +10,7 @@ Asiakkaalla olis hyvä olla jonkin lainen älyluuri/tabletti - muuten Appin lata
 # Laatijan nimi: peteKidHUB
 
 ## Päiväys: 27.1.16 / Versio 1.0
-## Prosessi: Osto Marketista (Käyttöönotto)
+## Prosessi: Appin lataus (Käyttöönotto)
 
 * rooli1: Asiakas
 * rooli2: App-Store vastaava
