@@ -1,6 +1,6 @@
-KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+Asiakas ostaa tuotteen lähimarketista.
 
-Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Asiakas kuulee tuotteesta/näkee mainoksen ja suuntaa ostoksille Mustin Tarvikepuotiin.
 
 ![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
 
@@ -9,14 +9,10 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 ## Päiväys: 27.1.16 / Versio 1.0
 ## Prosessi: Osto Marketista (Käyttöönotto)
 
-rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
-rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
-rooli 3 esim. pääkäyttäjä Kaikki oikeudet
-Esitiedot/ehdot
+Rooli1: Asiakas
+Rooli2: Tekninen tukihenkilö
+Rooli3: Mentori - koulutuksen saanut PetCapsule asiantuntija
 
-Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
-Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-Käyttötapauksen kuvaus
 
 ## Nouto Mustin-Tarvike puodista
 ### Askel1
