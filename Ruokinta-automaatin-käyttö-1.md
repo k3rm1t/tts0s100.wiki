@@ -2,7 +2,7 @@
 
 Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
-
+![](https://www.lucidchart.com/publicSegments/view/76c30bd1-af97-4dd8-b3c8-23aa7ab202cb/image.png)
 # Laatija
  Laatijan nimi: k3rm1t
 
@@ -14,9 +14,6 @@ rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
 rooli 3 esim. pääkäyttäjä Kaikki oikeudet
 Esitiedot/ehdot
 
-Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
-Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-Käyttötapauksen kuvaus
 
 ## Kausaus/käyttöönotto
 ### Askel1
