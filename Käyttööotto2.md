@@ -10,7 +10,7 @@ Asiakkaalla pitää olla tilava auto sekä hyvin lämmitetty olkkari, myös kuus
 # Laatijan nimi: peteKidHUB
 
 ## Päiväys: 27.1.16 / Versio 1.0
-## Prosessi: Osto Marketista (Käyttöönotto)
+## Prosessi: Tuotteen "Kasaus" (Käyttöönotto)
 
 * rooli1: Asiakas
 * rooli2: Tekninen tuki - jos tulee ongelmia (24h päivystys Just in Case)
