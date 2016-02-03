@@ -208,7 +208,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 1
 
    * [Rekisteröityminen](Käyttötapaus 1)
-
+   * [Ruokinta tapaus](Ruokinta automaatin käyttö 1)
 ### Käyttötapaus 2
 
    * [Käyttöönotto1](Käyttööotto1)
