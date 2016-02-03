@@ -220,6 +220,8 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 3
 
    * [Videopuhelu](videopuhelu)
+   * [Puhelun muodostaminen](Puhelun muodostaminen)
+   * [Puhelun ylläpitäminen](Puhelun ylläpitäminen)
 
 ### Käyttötapaus 4
 
