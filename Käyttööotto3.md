@@ -1,6 +1,9 @@
-KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+Appin Lataus älylaitteellesi.
 
-Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Asiakas lataa itselleen Appin ja luo samalla itselleen henkilökohtaisen PetCapsule-tilin.
+
+## Esiehdot
+Asiakkaalla olis hyvä olla jonkin lainen älyluuri/tabletti - muuten Appin lataus ei onnistu! Varmennuksenn voidaan käyttää myös pankkitunnistust tms. jos on voimassa olevat tilit ja luottotiedot kunnossa!
 
 ![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
 
@@ -9,14 +12,8 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 ## Päiväys: 27.1.16 / Versio 1.0
 ## Prosessi: Osto Marketista (Käyttöönotto)
 
-rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
-rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
-rooli 3 esim. pääkäyttäjä Kaikki oikeudet
-Esitiedot/ehdot
-
-Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
-Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-Käyttötapauksen kuvaus
+* rooli1: Asiakas
+* rooli2: App-Store vastaava
 
 ## PetCapsule Appin lautaus
 ### Askel1
