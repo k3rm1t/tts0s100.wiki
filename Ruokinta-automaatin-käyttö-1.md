@@ -36,6 +36,8 @@ Käyttötapauksen kuvaus
 
 ### Poikkeukset
 * Laite ei toimi oikein --> Luetaan uudelleen ohjeet jos ei vieläkään niin yhteyttä apuun.
+* Laitteeseen ei saada yhteyttä --> Tarkista verkkoyhteys, jos ok ota yhteyttä tukeen.
+* Toiminta häiriö --> Resetoikaa laitteet. jos ei auta niin yhteys tukeen.
 
 
 ## Lopputulos
