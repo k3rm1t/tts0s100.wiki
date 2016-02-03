@@ -1,6 +1,6 @@
-KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+Asiakas ostaa tuotteen lähimarketista
 
-Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+
 
 ![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
 
