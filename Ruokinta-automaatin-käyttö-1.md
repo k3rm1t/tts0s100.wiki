@@ -6,8 +6,8 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 # Laatija
  Laatijan nimi: k3rm1t
 
-## Päiväys: 03.02.16 / Versio 1.0
-## Prosessi: Ruoan annostelu
+ Päiväys: 03.02.16 / Versio 1.0
+ Prosessi: Ruoan annostelu
 
 rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
 rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
