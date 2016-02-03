@@ -37,7 +37,8 @@ Käyttäjällä oltava voimassaolevat pankkitunnukset. Kirjautuminen pilveen tap
 * Ei internet yhteyttä!! --> Korjaa oma yhteytesi
 * Kirjautumisessa ongelmia --> Yritä hetken kuluttua uudelleen. Jos ei auta niin yhteys tukeen.
 * Toimenpidettä ei saada tehtyä --> yritä uudelleen. jos ei auta niin yhteys tukeen.
-
+* Pilvipalvelut Rikki --> Toiminnot on monistettu usealle palvelimelle, joten ei haittaa vaikka joku niistä kaatuu.
+    * Jos kaikki alhaalla -->MAHDOTONTA
 ## Lopputulos
 * Asiakas saa tehtyä halutun toimenpiteen pilvessä.
 
