@@ -2,6 +2,9 @@ Asiakas ostaa tuotteen lähimarketista.
 
 Asiakas kuulee tuotteesta/näkee mainoksen ja suuntaa ostoksille Mustin Tarvikepuotiin.
 
+##Esiehdot
+Asiakas pitää tavoittaa mainoksella (Päivänlehti, TV, Sähköposti, Lentolehtiset, Huhupuheet, Radio - puska ja tavallinen)
+
 ![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
 
 # Laatijan nimi: peteKidHUB
@@ -10,8 +13,7 @@ Asiakas kuulee tuotteesta/näkee mainoksen ja suuntaa ostoksille Mustin Tarvikep
 ## Prosessi: Osto Marketista (Käyttöönotto)
 
 * Rooli1: Asiakas
-* Rooli2: Tekninen tukihenkilö
-* Rooli3: Mentori - koulutuksen saanut PetCapsule asiantuntija
+* Rooli2: Mentori - koulutuksen saanut PetCapsule asiantuntija
 
 
 ## Nouto Mustin-Tarvike puodista
