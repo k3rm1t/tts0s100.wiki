@@ -1,6 +1,9 @@
-Asiakas ostaa tuotteen lähimarketista
+Asiakas Laittaa tuotteen käyttökuntoon
 
+Asiakas on juuri karauttanut pihaansa vanhalla Skodallaan, PetCapsule-StarterPack peräkontissa. Nyt toute on olohuoneen lattialla ja jännitys tiivistyy...
 
+## Esiehdot
+Asiakkaalla pitää olla tilava auto sekä hyvin lämmitetty olkkari, myös kuusiokulma-avain on suositeltava, mutta jos ei ole omasta takaa sen voi ostaa parin hyllyrivin päästä: Työkaluosastolta.
 
 ![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
 
@@ -9,14 +12,9 @@ Asiakas ostaa tuotteen lähimarketista
 ## Päiväys: 27.1.16 / Versio 1.0
 ## Prosessi: Osto Marketista (Käyttöönotto)
 
-rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
-rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
-rooli 3 esim. pääkäyttäjä Kaikki oikeudet
-Esitiedot/ehdot
+* rooli1: Asiakas
+* rooli2: Tekninen tuki - jos tulee ongelmia (24h päivystys Just in Case)
 
-Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
-Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-Käyttötapauksen kuvaus
 
 ## Kausaus/käyttöönotto
 ### Askel1
