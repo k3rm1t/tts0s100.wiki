@@ -211,6 +211,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
+![](https://www.lucidchart.com/publicSegments/view/f1e09bef-f5b9-4d58-9441-9ab44eea4eed/image.png)
+
    * [Käyttöönotto1](Käyttööotto1)
    * [Käyttöönotto2](Käyttööotto2)
    * [Käyttöönotto3](Käyttööotto3)
