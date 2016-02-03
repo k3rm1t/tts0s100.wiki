@@ -1,9 +1,9 @@
 [Home](Home)
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
+PetCapsule on hieno idea lemmikkien hoitoon helpottavasta asiasta. se mahdollistaa eläimen hoitamisen osittain etänä sekä mahdollisuuden nähdä eläin vaikka olet matkoilla. 
 
-tv:NarsuMan
+tv:NarsuMan the owner of the PetCapsule OY
 
 
 
@@ -38,7 +38,7 @@ Sisällysluettelo ?
   * Tärkeätä tietää
      * Tänne Deatlineja yms.
   * Oleellista lukijalle ?
-     * Käyttö kielletty muilta Kyberiläisiltä!!!
+     * Käyttö kielletty muilta Kyberiläisiltä!!! Sekä kailta muilta ilman lupaa...
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
@@ -47,12 +47,12 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * NarsuMan
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * PST Corp.
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
