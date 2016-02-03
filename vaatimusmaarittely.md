@@ -210,9 +210,9 @@ ohjelmiston osa-alueita/lohkoja?
    * [Pilveen tallentaminen](Pilveen tallentaminen)
 ### Käyttötapaus 2
 
-   * [Käyttöönotto1](Käyttööotto1)
-   * [Käyttöönotto2](Käyttööotto2)
-   * [Käyttöönotto3](Käyttööotto3)
+   * [Osto Marketista](Käyttööotto1)
+   * [Tuotteen Kasaus](Käyttööotto2)
+   * [Appin Lataus](Käyttööotto3)
 
 ### Käyttötapaus 3
 
