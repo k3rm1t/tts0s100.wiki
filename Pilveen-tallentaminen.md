@@ -1,7 +1,7 @@
 ##KÄYTTÖTAPAUKSEN NIMI 
 ###Tietojen tallennus pilveen
 Tiedot tallentuvat pilveen.(Asiakkaan tekemät ruokintakerrat sekä kirjautumiset)
-
+![](https://www.lucidchart.com/publicSegments/view/76c30bd1-af97-4dd8-b3c8-23aa7ab202cb/image.png)
 ## Tekijän tiedot:
  Laatijan nimi: k3rm1t
  Päiväys: 03.02.16 / Versio 1.0
