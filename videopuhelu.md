@@ -39,3 +39,5 @@ Käyttötapauksen kuvaus
 
 ## Käyttötiheys: 
 * aina kun asiakas ottaa yhteyden
+
+![](https://www.lucidchart.com/publicSegments/view/1de5c89e-0582-433a-8447-2f53c5a9dc3a/image.png)
