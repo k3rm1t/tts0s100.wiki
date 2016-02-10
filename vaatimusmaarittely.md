@@ -168,25 +168,25 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Ominaisuudet :game_die: 
 
-### Rekisteröityminen
+### Rekisteröityminen :recycle: 
 
   * Appin latauksen yhteydessä käyttäjä luo itselleen PetCapsule-tilin (personalisoi käyttökoemuksen)
   * Vaatimukset: Vahvistus sähköpostin pitää saapua 15 min sisällä (uudelleen lähetys ajstin), Tiedot eivät saa kadota bittiavaruuteen (varmuuskopiointi), rekisteröityminen mahdollistettava 100 yhtäaikaiselle käyttäjälle.
   * Testauksessa huomioitavaa: Pommitetaan kirjautumis palvelinta, paineistetaan vahvistus-sähköpostipalvelinta.
 
-### Ruokintamaatin etäohjaus
+### Ruokintamaatin etäohjaus :hamburger: 
 
   * Älylaitteen sovelluksella voidaan ruokkia Miisu tai Murre etänä.
   * Vaatimukset: Muonamaatti ei saa jumittua (stright yhteys tukee, jos näin käy), Yhteys muodostetaan uudelleen jos se katkeaa keskenkaiken.
   * Testauksessa huomioitavaa: Automaattia koekäytetään 20 eri taloudessa.
 
-### Videopuhelu
+### Videopuhelu :video_camera: 
 
   * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella.
   * Vaatimukset: Yhteys muodostetaan uudelleen, jos se katkeaa, Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa.
   * Testauksessa huomioitavaa: Määritetään resoluutio, joka on fiksu kaikilla laitteilla.
 
-### Pilvipalvelu
+### Pilvipalvelu :cloud: 
 
   * Pilvipalvelussa käyttäjä voi selata/muokata omaa profiiliaan ja sinne tallennetaan tietoa PetCapsulesta.
   * Vaatimukset: Jos palvelin kaatuu, liikenne ohjataan 1 minuutissa kulkemaan varapalvelimen kautta, 2 verkkoinsinööriä tarkkailee/huoltaa pilveä 24/7.
