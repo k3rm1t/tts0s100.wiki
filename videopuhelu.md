@@ -4,10 +4,10 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 
 ![](https://www.lucidchart.com/publicSegments/view/4249f840-3dcb-45f0-8b39-c7b5b9654594/image.png)
 
-# Laatijan nimi: peteKidHUB
+# Laatijan nimi: samijussinmaki
 
 ## Päiväys: 27.1.16 / Versio 1.0
-## Prosessi: Osto Marketista (Käyttöönotto)
+## Prosessi: Videopuhelu 
 
 rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
 rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
