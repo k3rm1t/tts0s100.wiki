@@ -6,7 +6,7 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 
 # Laatijan nimi: samijussinmaki
 
-## Päiväys: 27.1.16 / Versio 1.0
+## Päiväys: 10.2.16 / Versio 1.0
 ## Prosessi: Videopuhelu 
 
 rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
