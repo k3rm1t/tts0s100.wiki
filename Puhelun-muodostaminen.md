@@ -1,4 +1,4 @@
-VIDEOPUHELU
+PUHELUN MUODOSTAMINEN
 
 Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
@@ -7,7 +7,7 @@ Yleiskuvaus Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. E
 # Laatijan nimi: samijussinmaki
 
 ## Päiväys: 27.1.16 / Versio 1.0
-## Prosessi: Videopuhelu 
+## Prosessi: Puhelun Muodostaminen 
 
 rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
 rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
