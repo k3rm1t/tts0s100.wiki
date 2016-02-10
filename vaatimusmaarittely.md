@@ -214,6 +214,7 @@ ohjelmiston osa-alueita/lohkoja?
    * [Osto Marketista](Käyttööotto1)
    * [Tuotteen Kasaus](Käyttööotto2)
    * [Appin Lataus](Käyttööotto3)
+   * [Segvenssikaavio](Segvenssikaavio)
 
 ### Käyttötapaus 3
 
