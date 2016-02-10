@@ -166,32 +166,34 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+## Ominaisuudet
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+### Rekisteröityminen
+
+  * Appin latauksen yhteydessä käyttäjä luo itselleen PetCapsule-tilin (personalisoi käyttökoemuksen)
+  * Vaatimukset: Vahvistus sähköpostin pitää saapua 15 min sisällä, Tiedot eivät saa kadota bittiavaruuteen (varmuuskopiointi)
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Ruokintamaatin etäohjaus
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Älylaitteen sovelluksella voidaan ruokkia Miisu tai Murre etänä.
+  * Vaatimukset: Muonamaatti ei saa jumittua (stright yhteys tukee, jos näin käy), Yhteys muodostetaan uudelleen jos se katkeaa keskenkaiken.
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 3
+### Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella.
+  * Vaatimukset: Yhteys muodostetaan uudelleen, jos se katkeaa, Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa.
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 4
+### Pilvipalvelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Pilvipalvelussa käyttäjä voi selata/muokata omaa profiiliaan ja sinne tallennetaan tietoa PetCapsulesta.
+  * Vaatimukset: Jos palvelin kaatuu, liikenne ohjataan 1 minuutissa kulkemaan varapalvelimen kautta, 2 verkkoinsinööriä tarkkailee/huoltaa pilveä 24/7.
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
