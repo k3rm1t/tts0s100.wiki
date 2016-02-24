@@ -46,13 +46,11 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
 ### Tilaaja
 
   * NarsuMan
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
+  
 ### Toimittaja
 
   * PST Corp.
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
+  
 ### Aikataulu
 
   * Mitä alustavasti tullaan tekemään ja milloin ?
@@ -70,10 +68,7 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
 
 
   * [Linkki asiakasprofiileihin](https://github.com/k3rm1t/tts0s100/wiki/asiakasprofiilit)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-
-
+ 
 ## Sidosryhmäkartta (Stakeholder map)
 ![](https://www.lucidchart.com/publicSegments/view/5cd04d52-338e-4f40-905f-c93856399efb/image.png)
 ### Tapaus: Tuote ostetaan Marketista
