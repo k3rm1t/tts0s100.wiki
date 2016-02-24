@@ -172,7 +172,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 [Ruokinta-automaatin etäohjaus](ruokintamaatti)
 
-[Videopuhelu](videopuhelu)
+[Videopuhelu](videopuhominaisuus)
 
 
 
