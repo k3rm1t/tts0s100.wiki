@@ -5,3 +5,5 @@
 * Asiakkaana haluan pystyä päivittämään tuotettani.
 * Asiakkaana haluan annostella ruokaa etänä.
 * Asiakkaana haluan ottaa yhteyttä koska haluan.
+* Asiakkaana haluan käyttää palvelua windows-laitteilla.
+* Asiakkaana haluan käyttää palvelia Linux-laitteilla.
