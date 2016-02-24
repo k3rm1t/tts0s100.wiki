@@ -73,8 +73,8 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
 
 [Tapaus: Tuote ostetaan marketista](tapaus_market)
 
-### Tapaus: Videopuhelu
-![](https://www.lucidchart.com/publicSegments/view/13f6d447-997d-4cb5-9757-3ba8998397ab/image.png)
+[Tapaus: Videopuhelu](tapaus_vipuh)
+
 ### Tapaus: Lisälaitteen etähallinta
 ![](https://www.lucidchart.com/publicSegments/view/13183bb6-7393-4441-becd-fe27c6b2d99e/image.png)
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
