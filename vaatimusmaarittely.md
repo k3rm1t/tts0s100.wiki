@@ -144,6 +144,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 [Pilvipalvelu](pilvessä)
 
+[Screen Shot](kuvagalleria)
 
 
 
