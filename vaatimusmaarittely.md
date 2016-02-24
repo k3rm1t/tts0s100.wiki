@@ -69,8 +69,8 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
 
   * [Linkki asiakasprofiileihin](https://github.com/k3rm1t/tts0s100/wiki/asiakasprofiilit)
  
-## Sidosryhmäkartta (Stakeholder map)
-![](https://www.lucidchart.com/publicSegments/view/5cd04d52-338e-4f40-905f-c93856399efb/image.png)
+[Sidosryhmäkartta](Stakeholdermap)
+
 ### Tapaus: Tuote ostetaan Marketista
 ![](https://www.lucidchart.com/publicSegments/view/0bc4294b-f805-4635-a421-0ff26be04d8d/image.png)
 ### Tapaus: Videopuhelu
