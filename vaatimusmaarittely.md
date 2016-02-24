@@ -168,7 +168,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Ominaisuudet :game_die: 
 
-![rekisteröityminen](Rekisteröityminen)
+[rekisteröityminen](Rekisteröityminen)
 
 ### Ruokintamaatin etäohjaus :hamburger: 
 
