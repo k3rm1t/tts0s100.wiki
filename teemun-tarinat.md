@@ -11,3 +11,4 @@
 * Asiakkaana haluan voida vaihtaa laatikkoani jos se ei enään sovi sisustukseen.
 * Asiakkaana haluan mahdollisuuden vaihtaa kameran toiseen.
 * Asiakkaana haluan voida kustomoida laatikkoani.
+* Asiakkaana haluan että virtajohto kestää eläintä.
