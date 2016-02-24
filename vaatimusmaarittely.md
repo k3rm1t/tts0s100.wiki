@@ -168,6 +168,7 @@ ohjelmiston osa-alueita/lohkoja?
    * [Videopuhelu](videopuhelu)
    * [Puhelun muodostaminen](Puhelun muodostaminen)
    * [Puhelun ylläpitäminen](Puhelun ylläpitäminen)
+## Käyttötapaukset
 
 ## Riskit  (Risks)
 
