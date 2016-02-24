@@ -16,7 +16,7 @@ Julkinen - Dokumentin sisältöä saa käyttää lupaa vastaan.
 
 Tämän dokumentin oikeuksia hallitsee seuraavat henkilöt:
 
-k3rm1t :frog: 
+k3rm1t the :frog: 
 
 peteKidHUB :dolphin:  
 
