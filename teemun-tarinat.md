@@ -12,3 +12,5 @@
 * Asiakkaana haluan mahdollisuuden vaihtaa kameran toiseen.
 * Asiakkaana haluan voida kustomoida laatikkoani.
 * Asiakkaana haluan että virtajohto kestää eläintä.
+* Asiakkaana haluan pitää tietoni salassa.
+* Asiakkaana haluan ostaa lisäosia.
