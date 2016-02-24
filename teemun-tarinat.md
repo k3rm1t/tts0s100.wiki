@@ -1,19 +1,7 @@
-##Asiakas tarina nro.4
+* Asiakaana haluan vertailla tuotteiden hintoja internetissä
+* Asiakaana haluan tarkastella kirjautumis historiaansa pilvipalvelussaö.
+* Asiakaana haluan käyttää ohjauksessa puhelinta.
+* Asiakaana haluan tarkastella annosteltujen annosten määrää.
+* Asiakaana haluan pystyä päivittämään tuotettani
 
-*Asiakas haluaa vertailla tuotteiden hintoja internetissä
 
-##Asiakas tarina nrt. 5
-
-*Asiakas haluaa tarkastella kirjautumis historiaansa pilvipalvelussaö.
-
-##Asiakas tarina nro. 6
-
-*Asiakas haluaa käyttää ohjauksessa puhelinta.
-
-## Asiakas tarina nro. 7
-
-*Asiakas haluaa tarkastella annosteltujen annosten määrää.
-
-##Asiakas tarina nro. 8
-
-*
