@@ -71,8 +71,8 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
  
 [Sidosryhmäkartta](Stakeholdermap)
 
-### Tapaus: Tuote ostetaan Marketista
-![](https://www.lucidchart.com/publicSegments/view/0bc4294b-f805-4635-a421-0ff26be04d8d/image.png)
+[Tapaus: Tuote ostetaan marketista](tapaus_market)
+
 ### Tapaus: Videopuhelu
 ![](https://www.lucidchart.com/publicSegments/view/13f6d447-997d-4cb5-9757-3ba8998397ab/image.png)
 ### Tapaus: Lisälaitteen etähallinta
