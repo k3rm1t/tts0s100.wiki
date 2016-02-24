@@ -39,9 +39,9 @@ Sisällysluettelo ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
-Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mies. Hän ostaa PetCapsulen sekä joitakin lisälaitteita, esim. ruokintalaitteen. Jarno käy paljon matkoillaan ja hän voi jättää eläimensä kotiin siksi aikaa ja hoitaa ruokinnan etänä. Jarno on tyytyväinen laitteeseen ja sen suomiin mahdollisuuksiin.
+[Asiakas Tarinat 1/3](petrin tarinat)
+[Asiakas Tarinat 2/3](teemun tarinat)
+[Asiakas Tarinat 3/3](samin tarinat)
 
 ### Tilaaja
 
