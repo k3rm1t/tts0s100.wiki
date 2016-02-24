@@ -154,11 +154,11 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](Käyttötapaus 1)
    * [Ruokinta tapaus](Ruokinta automaatin käyttö 1)
    * [Pilveen kirjautuminen](Kirjautuminen pilveen)
    * [Pilveen tallentaminen](Pilveen tallentaminen)
    * [Sekvenssikaavio](Sekvenssikaavio)
+
 ### Käyttötapaus 2
 
    * [Osto Marketista](Käyttööotto1)
