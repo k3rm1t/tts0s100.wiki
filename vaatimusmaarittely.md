@@ -75,11 +75,9 @@ Jarno Purnu on eläimistä kiinnostunut ja tietoteknisesti valveutunut nuori mie
 
 [Tapaus: Videopuhelu](tapaus_vipuh)
 
-### Tapaus: Lisälaitteen etähallinta
-![](https://www.lucidchart.com/publicSegments/view/13183bb6-7393-4441-becd-fe27c6b2d99e/image.png)
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+[Tapaus: Lisälaitteen etähallinta](lisalaite_eta)
 
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
+
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
