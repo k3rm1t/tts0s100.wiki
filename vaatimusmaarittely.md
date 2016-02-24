@@ -40,7 +40,9 @@ Sisällysluettelo ?
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
 [Asiakas Tarinat 1/3](petrin tarinat)
+
 [Asiakas Tarinat 2/3](teemun tarinat)
+
 [Asiakas Tarinat 3/3](samin tarinat)
 
 ### Tilaaja
