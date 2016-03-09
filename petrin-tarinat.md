@@ -18,6 +18,7 @@
 * Asiakkaana haluan lemmikille nettiyhteyden (Kissa videoita)
 * Asiakkaana haluan laatikkoon takaoven ja kattoikkunan
 * Asiakkaana haluan lemmikilleni grilli/Thai-ruokaa
+* Asiakkaana haluan 3D-HD kuvalaatua tai parempaa
 
 [Vähän hevimpiä tarinoita](tänne lisää jos jää aikaa)
 
