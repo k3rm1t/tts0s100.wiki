@@ -19,6 +19,7 @@
 * Asiakkaana haluan laatikkoon takaoven ja kattoikkunan
 * Asiakkaana haluan lemmikilleni grilli/Thai-ruokaa
 * Asiakkaana haluan 3D-HD kuvalaatua tai parempaa
+* Asiakkaana haluan että tuote on 99% kotimainen
 
 [Vähän hevimpiä tarinoita](tänne lisää jos jää aikaa)
 
