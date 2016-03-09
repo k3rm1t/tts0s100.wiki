@@ -1,6 +1,8 @@
 [Home](Home)
 # Dokumentista
+
 ![käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_a1XXcuX7SxadqqqsQtxxL8gFBgc7iDZr.1457527607742)
+
 PetCapsule on hieno idea lemmikkien hoitoon helpottavasta asiasta. Se mahdollistaa eläimen hoitamisen osittain etänä sekä mahdollisuuden nähdä eläin vaikka olet matkoilla. Tämän dokumentin tarkoituksena on kerätä C1-ryhmän ajatuksia ja idepoita tämän jo valmiiksi pitkällevietyyn yritysideaan liittyen, ja jatko jalostaa sitä parhaan kykymme mukaan. Olemme taustaltamme Kyberturvallisuus opiskelijoita, joten pyrimme tuomaan kehitysprosessiin oman mausteemme persoonamme ja sielumme muodossa. Toivomme, että kurssin lopussa ryhmällämme on käsissään laaja kokonaisuus ideoita, jotka voimme hyvillä mielin lynkata Narsulle .__________________________________________________________________________.  
 
 
