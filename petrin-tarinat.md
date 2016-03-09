@@ -16,8 +16,8 @@
 * Asiakkaana haluan että voin jälleen myydä laatikon minimissään 50% hintaan
 * Asiakkaana haluan lemmikille mahdollisuuden katsoa NetFlixiä
 * Asiakkaana haluan lemmikille nettiyhteyden (Kissa videoita)
-* Asiakkaana haluan laatikkoon takaoven ja ikkunan
-
+* Asiakkaana haluan laatikkoon takaoven ja kattoikkunan
+* Asiakkaana haluan lemmikilleni grilli/Thai-ruokaa
 
 [Vähän hevimpiä tarinoita](tänne lisää jos jää aikaa)
 
