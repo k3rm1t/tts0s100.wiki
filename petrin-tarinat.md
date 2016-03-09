@@ -11,6 +11,12 @@
 * Asiakkaana haluan ettei laatikossa ole teräviä kulmia
 * Asiakkaana haluan jouksevaa lähdevettä lemmikin juomakuppiin
 * Asiakkaana haluan PetCapsulesta myös akvaario-mallin
+* Asiakkaana haluan ladata lemmikkini kommeluksia livenä nettiin
+* Asiakkaana haluan laatikkoon tekonurmen
+* Asiakkaana haluan että voin jälleen myydä laatikon minimissään 50% hintaan
+* Asiakkaana haluan lemmikille mahdollisuuden katsoa NetFlixiä
+* Asiakkaana haluan lemmikille nettiyhteyden (Kissa videoita)
+* Asiakkaana haluan laatikkoon takaoven ja ikkunan
 
 
 [Vähän hevimpiä tarinoita](tänne lisää jos jää aikaa)
