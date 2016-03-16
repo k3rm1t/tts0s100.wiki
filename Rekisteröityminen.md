@@ -30,7 +30,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 
-
+![rekisteröityminen](https://raw.githubusercontent.com/k3rm1t/tts0s100/master/Capture.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
