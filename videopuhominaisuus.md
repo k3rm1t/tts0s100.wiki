@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Videopuhelu :video_camera: 
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: peteKidHUB
+* Status (_**Ehdotus**_/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen
 
 
 ### Käyttötapaukset (Use Cases)
@@ -60,7 +60,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ----------------------------------------------------------
 ### Videopuhelu :video_camera: 
 
-  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella.
   * Vaatimukset: 
 * Yhteys muodostetaan uudelleen, jos se katkeaa
 * Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa.
