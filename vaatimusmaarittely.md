@@ -148,6 +148,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 [Screen Shot](kuvagalleria)
 
+[Puhelinluoettelo](puhluettelo)
+
 
 
 ## Käyttötapaukset
