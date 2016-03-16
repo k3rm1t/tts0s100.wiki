@@ -150,6 +150,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 [Puhelinluoettelo](puhluettelo)
 
+## (S)Mokkeja
+
 [Petrin Mocit](Mokki 1)
 
 ## Käyttötapaukset
