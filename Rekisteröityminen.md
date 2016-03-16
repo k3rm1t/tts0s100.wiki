@@ -1,7 +1,7 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Rekisteröityminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: k3rm1t
+* Status (_**Ehdotus**_/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
@@ -18,13 +18,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+
+
+
+
+
+* Asiakkaana haluan ottaa yhteyttä palveluun koska haluan.
+* Asiakkaana haluan käyttää palvelua windows-laitteilla.
+* Asiakkaana haluan käyttää palvelua Linux-laitteilla.
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
