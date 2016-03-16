@@ -2,3 +2,4 @@
 [Videopuhelusovellus](https://www.fluidui.com/editor/live/preview/p_HGDoIxlIzmTE2noVoKG0SHpqwdUIGbWQ.1458123158025)
 
 ![Kissa tykkää susta](https://raw.githubusercontent.com/k3rm1t/tts0s100/master/PetCapsule.JPG)
+### Tässä aplikaation aloitus ruutu - sillä voi soittaa, selata galleriaa tai -puhelinluettteloa
