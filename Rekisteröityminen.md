@@ -12,3 +12,4 @@
 |YVA0004| Palvelussa täytyy voida vaihtaa unohtunut salasana| 
 |YVA0005| Kirjautumislinkin täytyyy löytyä halposti etusivulta|PeteKidHub|PeteKidHub|
 |YVA0006| Kirjautumisen täytyy olla mahdollista Edgellä, Firefoxilla, Chromella, Safarillaelaimella|
+|YVA0007| Palvelun täytyy toimia IPhonessa| toteutus|samijussinmaki|PeteKidHub|
