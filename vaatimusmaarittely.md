@@ -152,7 +152,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## (S)Mokkeja
 
-[Petrin Mocit](Mokki 1)
+[Videopuhelu Mokkit](Mokki 1)
 
 ## Käyttötapaukset
 
