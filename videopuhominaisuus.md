@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen
+  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen, josta hän voi tyytyväisenä kertoa eteenpäin.
 
 
 ### Käyttötapaukset (Use Cases)
