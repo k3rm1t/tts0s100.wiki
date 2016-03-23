@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Ostomarketista
 
   * Testitapauksen suunnittelija: peteKidHUB
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
@@ -7,34 +7,31 @@
 
 ### Testin kuvaus
 
-Testataan toimiiko videoyhteys lemmikkiin moitteettomasti.
+Testataan löytääkö asiakas PetCapsule osaston MustinMegaMarketista.
 
 ### Testin tavoite
 
-Varmistetaan että lupaamamme katkeamaton/laadukas videoyhteys säilyy läpi videopuhelun (kesto 5 min)
+Haluamme tuoteperheellemme Marketin parhaan paikan, niin että asiakas löytää tuotteen ja ne ovat hyvin esillä.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus [Osto marketista](https://github.com/k3rm1t/tts0s100/wiki/K%C3%A4ytt%C3%B6%C3%B6otto2)
 
 ### Alkutilanne (Pre-state): 
 
-Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. Hänelle tulee ikävä Miisua ja päättää sourittaa videopuhelun HP:n läppärillään.
+Randomilla valitut vapaaehtoise laitetaan markettiin ostamaan lemmieläin tuotteita - heille ei ole kerrottu PetCapsulesta ja katsotaan tarttuuko niitä asiakkaiden mukaan - budjetti 500 €
 
 ### Testiaskeleet (Test Steps)
 
-1. Soitetaan Miisulle
-2. Varmistetaan että yhteys muodostuu 30 sekunnin kuluessa
-3. Varmistetaan että yhteys pysyy 
+1. Koehenkilöt päästetään kauppaan
+2. Heitä seurataan gyro-koptereilla ja GPS:llä
+3. Asikas poimii kärryynsä parhaaksi katsomiaan tuotteita
+4. Lopuksi tarkastetaan mitä kärrystä löytyy
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+* Asiakkaita ei saa ohjata, vaan heidän on toimittava itsenäisesti
+* PetCapsule-tuotteista saa pisteitä: alle 20 € tuote = 10 p | 20-50 € tuote = 20 p | 50-100€ tuote 50 p | yli 100 € = 75 p | muu tuote 0 p | Pahin kilpailija -10 p
 
 ### Testin lopputilanne (End-State)
 
