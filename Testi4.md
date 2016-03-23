@@ -7,41 +7,42 @@
 
 ### Testin kuvaus
 
-Testataan toimiiko videoyhteys lemmikkiin moitteettomasti.
+Testataan onnistuuko asiakas kasaamaan tuotteen oikein!
 
 ### Testin tavoite
 
-Varmistetaan että lupaamamme katkeamaton/laadukas videoyhteys säilyy läpi videopuhelun (kesto 5 min)
+Varmistetaan, että asiakas saa tuotteen toimimaan suunnitellusti(oikein).
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Asiakkaan saatava tuote kasattua oikealla tavalla sen toiminnan takaamiseksi. 
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 
-Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. Hänelle tulee ikävä Miisua ja päättää sourittaa videopuhelun HP:n läppärillään.
+Asiakas on tuonut tuotteen liikkeestä/saanut sen posilla kotiinsa ja alkaa valmistelemaan sen käyttöönottoa.
 
 ### Testiaskeleet (Test Steps)
 
-1. Soitetaan Miisulle
-2. Varmistetaan että yhteys muodostuu 30 sekunnin kuluessa
-3. Varmistetaan että yhteys pysyy 
+1. Avataan kuljetuslaatikko
+2. Asiakas varmistaa, että tarvittavat komponentin/osat ovat tallella.
+3. Asikas lukee(?) ohjeet.
+4. Asiakas kasaa tuotteen ohjeen mukaan.
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* esim. Ohjeet ja osat oltava tallella
+ * *Huomioi:* esim. Ohjeet oltava oikella kiellellä
+ * *Huomioi:* esim. Ohjeita noudatettava!!
 
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Tuote on kasattu oikein ja on valmiina käyttöönottoon
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Tuote kasattu oikein
+FAIL Tuote kasattu väärin
