@@ -31,7 +31,8 @@ Randomilla valitut vapaaehtoiset laitetaan markettiin ostamaan lemmieläin tuott
 ### Huomioitava testin aikana
 
 * Asiakkaita ei saa ohjata, vaan heidän on toimittava itsenäisesti
-* PetCapsule-tuotteista saa pisteitä: alle 20 € tuote = 10 p | 20-50 € tuote = 20 p | 50-100€ tuote 50 p | yli 100 € = 75 p | muu tuote 0 p | Pahin kilpailija -10 p
+* PetCapsule-tuotteista saa pisteitä: 
+alle 20 € tuote = 10 p | 20-50 € tuote = 20 p | 50-100€ tuote 50 p | yli 100 € = 75 p | muu tuote 0 p | Pahin kilpailija -10 p
 
 ### Testin lopputilanne (End-State)
 
