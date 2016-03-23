@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCIDkäyttöönotto 2
 
   * Testitapauksen suunnittelija: k3rm1t
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
@@ -15,8 +15,8 @@ Varmistetaan, että asiakas saa tuotteen toimimaan suunnitellusti(oikein).
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan saatava tuote kasattua oikealla tavalla sen toiminnan takaamiseksi. 
-  * Käyttötapaus: [UC12345]()
+  * Vaatimus: [REQID10202](https://github.com/k3rm1t/tts0s100/wiki/K%C3%A4ytt%C3%B6%C3%B6otto2) Asiakkaan saatava tuote kasattua oikealla tavalla sen toiminnan takaamiseksi. 
+  * Käyttötapaus: [UC12345](https://github.com/k3rm1t/tts0s100/wiki/K%C3%A4ytt%C3%B6%C3%B6otto2)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
