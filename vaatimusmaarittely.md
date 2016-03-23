@@ -285,6 +285,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Riskiperustainen esi-testaussuunnitelma
 
+![testaaminen 1](testaus 1)
+
 ### Tunnistetut riskit ja testikohtee
 
   * Riski -> Testaustarve
