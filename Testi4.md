@@ -1,8 +1,8 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: peteKidHUB
+  * Testitapauksen suunnittelija: k3rm1t
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 23.03.2016
 
 
 ### Testin kuvaus
