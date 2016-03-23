@@ -47,5 +47,5 @@ esim.
 PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
 FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
 
-PASS Kirjaantumiseen kului aikaa =< 180 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 180 sekuntia
+PASS ruuan annosteluun kului aikaa =< 180 sekuntia
+FAIL ruuan annosteluun kului aikaa  > 180 sekuntia
