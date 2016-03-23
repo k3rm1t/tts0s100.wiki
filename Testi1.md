@@ -15,9 +15,8 @@ Varmistetaan että lupaamamme katkeamaton/laadukas videoyhteys säilyy läpi vid
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Videopuhelun muodostaminen [Tästä videpuheluun!](https://github.com/k3rm1t/tts0s100/wiki/videopuhominaisuus)
+  * [Aiheeseen liittyvä mokki](https://github.com/k3rm1t/tts0s100/wiki/Mokki-1)
 
 ### Alkutilanne (Pre-state): 
 
