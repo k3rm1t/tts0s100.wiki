@@ -27,21 +27,21 @@ Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. H
 
 1. Soitetaan Miisulle
 2. Varmistetaan että yhteys muodostuu 30 sekunnin kuluessa
-3. Varmistetaan että yhteys pysyy 
+3. Varmistetaan että yhteys pysyy laadukkaana 5 min
+4. Suljetaan yhteys oikeaoppisesti
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+* Kuva ei saa häröillä
+* Miisu pitää olla tunnistettavissa
+* Yhteyden pitää pysyä salassa
+* Yhteys käynnistyy/sulkeutuu oikein
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+Asiakas on saanut kerrottua asiansa Miisulle, ja on tyytyväinen kuvanlaatuun
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kuvanlaatu säilyy hyvänä koko 5 min ajan
+FAIL Kuvanlaadussa on ongelmia tai palvelu ei toimi oikealla tavalla
