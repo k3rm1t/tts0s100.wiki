@@ -19,7 +19,7 @@ Haluamme tuoteperheellemme Marketin parhaan paikan, niin että asiakas löytää
 
 ### Alkutilanne (Pre-state): 
 
-Randomilla valitut vapaaehtoise laitetaan markettiin ostamaan lemmieläin tuotteita - heille ei ole kerrottu PetCapsulesta ja katsotaan tarttuuko niitä asiakkaiden mukaan - budjetti 500 €
+Randomilla valitut vapaaehtoiset laitetaan markettiin ostamaan lemmieläin tuotteita - heille ei ole kerrottu PetCapsulesta ja katsotaan tarttuuko niitä asiakkaiden mukaan - budjetti 500 €
 
 ### Testiaskeleet (Test Steps)
 
