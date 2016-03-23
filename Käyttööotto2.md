@@ -1,6 +1,6 @@
 Asiakas Laittaa tuotteen käyttökuntoon
 
-Asiakas on juuri karauttanut pihaansa vanhalla Skodallaan, PetCapsule-StarterPack peräkontissa. Nyt toute on olohuoneen lattialla ja jännitys tiivistyy...
+Asiakas on juuri karauttanut pihaansa vanhalla Skodallaan, PetCapsule-StarterPack peräkontissa. Nyt tuote on olohuoneen lattialla ja jännitys tiivistyy...
 
 ## Esiehdot
 Asiakkaalla pitää olla tilava auto sekä hyvin lämmitetty olkkari, myös kuusiokulma-avain on suositeltava, mutta jos ei ole omasta takaa sen voi ostaa parin hyllyrivin päästä: Työkaluosastolta.
