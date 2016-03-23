@@ -23,7 +23,7 @@ Randomilla valitut vapaaehtoise laitetaan markettiin ostamaan lemmieläin tuotte
 
 ### Testiaskeleet (Test Steps)
 
-1. Koehenkilöt päästetään kauppaan
+1. Koehenkilöt päästetään kauppaan (20 kpl, kuitenkin marketissa vain 5 kpl kerrallaan)
 2. Heitä seurataan gyro-koptereilla ja GPS:llä
 3. Asikas poimii kärryynsä parhaaksi katsomiaan tuotteita
 4. Lopuksi tarkastetaan mitä kärrystä löytyy
@@ -35,10 +35,9 @@ Randomilla valitut vapaaehtoise laitetaan markettiin ostamaan lemmieläin tuotte
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+Asiakkaiden kärryssä on 500 € edestä elukkatilpehööriä ja toivottavasti kalliita PetCapsuleita. Lisäksi kysellään vapaaehtoisten mielipiteitä ja perudsteluja ostopäätöksille.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Jos piste keskiarvo on yli 150 p
+FAIL Jso piste keskiarvo jää alle 150 p
