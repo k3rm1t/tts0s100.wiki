@@ -40,4 +40,5 @@ Asiakkaiden kärryssä on 500 € edestä elukkatilpehööriä ja toivottavasti 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Jos piste keskiarvo on yli 150 p
+
 FAIL Jso piste keskiarvo jää alle 150 p
