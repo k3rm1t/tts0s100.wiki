@@ -290,6 +290,7 @@ ohjelmiston osa-alueita/lohkoja?
 [Testi3](Testi3)
 [Testi4](Testi4)
 [Testi5](Testi5)
+[Testi6](Testi6)
 
 ### Tunnistetut riskit ja testikohtee
 
