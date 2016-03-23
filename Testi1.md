@@ -25,11 +25,9 @@ Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. H
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+1. Soitetaan Miisulle
+2. Varmistetaan että yhteys muodostuu 30 sekunnin kuluessa
+3. Varmistetaan että yhteys pysyy 
 
 ### Huomioitava testin aikana
 
