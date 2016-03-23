@@ -7,11 +7,11 @@
 
 ### Testin kuvaus
 
-Testataan onnistuuko asiakas kasaamaan tuotteen oikein!
+Testataan onnistuuko testaaja kasaamaan tuotteen oikein!
 
 ### Testin tavoite
 
-Varmistetaan, että asiakas saa tuotteen toimimaan suunnitellusti(oikein).
+Varmistetaan, että testaaja saa tuotteen toimimaan suunnitellusti(oikein).
 
 ### Linkit
 
@@ -21,14 +21,14 @@ Varmistetaan, että asiakas saa tuotteen toimimaan suunnitellusti(oikein).
 
 ### Alkutilanne (Pre-state): 
 
-Asiakas on tuonut tuotteen liikkeestä/saanut sen posilla kotiinsa ja alkaa valmistelemaan sen käyttöönottoa.
+Testaaja on saanut tuotteen liikkeestä/saanut sen posilla kotiinsa ja alkaa valmistelemaan sen käyttöönottoa.
 
 ### Testiaskeleet (Test Steps)
 
 1. Avataan kuljetuslaatikko
-2. Asiakas varmistaa, että tarvittavat komponentin/osat ovat tallella.
-3. Asikas lukee(?) ohjeet.
-4. Asiakas kasaa tuotteen ohjeen mukaan.
+2. Varmistetaan, että tarvittavat komponentin/osat ovat tallella.
+3. Luetaan ohjeet.
+4. Kasataan tuote ohjeen mukaan.
 
 ### Huomioitava testin aikana
 
