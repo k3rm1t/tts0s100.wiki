@@ -7,27 +7,28 @@
 
 ### Testin kuvaus
 
-Testataan toimiiko videoyhteys lemmikkiin moitteettomasti.
+Testataan ruokinta-automaatin toiminnan tarkastus.
 
 ### Testin tavoite
 
-Varmistetaan että lupaamamme katkeamaton/laadukas videoyhteys säilyy läpi videopuhelun (kesto 5 min)
+Varmistetaan että lupaamamme ruokinta-automaatti toimii (kesto 5 min)
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia   
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 
-Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. Hänelle tulee ikävä Miisua ja päättää sourittaa videopuhelun HP:n läppärillään.
+Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. Hänelle tulee ikävä Miisua ja päättää ruokkia lemmikkinsä.
 
 ### Testiaskeleet (Test Steps)
 
-1. Soitetaan Miisulle
-2. Varmistetaan että yhteys muodostuu 30 sekunnin kuluessa
-3. Varmistetaan että yhteys pysyy 
+1. Avataan sovellus
+2. Kirjaudutaan sisään
+3. Valitaan ruokinta
+4. Varmistetaan että ruokinta menee perille 
 
 ### Huomioitava testin aikana
 
