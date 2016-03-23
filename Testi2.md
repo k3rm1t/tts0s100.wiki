@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID4123
+### Testitapaus ID  : TCID Ruokinta-automaatin toiminta
 
   * Testitapauksen suunnittelija: samijussinmaki
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
@@ -32,15 +32,19 @@ Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. H
 
 ### Huomioitava testin aikana
 
-esim
+
  * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
+ * *Huomioi:* esim. Ruoka-automaatti on tyhjä
+ * *Huomioi:* esim. Ruoka-automaatti on on jumissa, tee uusi yritys
  * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
  * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
-esim.
+
  - Jokainen ruokinta onnistui
+ - Ruokinta-automaatti jumittui
+ - Yhteys katkeisi
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
