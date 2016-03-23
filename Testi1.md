@@ -1,22 +1,17 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
+  * Testitapauksen suunnittelija: peteKidHUB
+  * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
   * Luontipvm : 26.06.2015
 
-### Päivityshistoria
-
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Testataan toimiiko videoyhteys lemmikkiin moitteettomasti.
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Varmistetaan että lupaamamme katkeamaton/laadukas videoyhteys säilyy läpi videopuhelun (kesto 5 min)
 
 ### Linkit
 
@@ -26,7 +21,7 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumise
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. Hänelle tulee ikävä Miisua ja päättää sourittaa videopuhelun HP:n läppärillään.
 
 ### Testiaskeleet (Test Steps)
 
