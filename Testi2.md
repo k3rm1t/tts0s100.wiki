@@ -40,9 +40,12 @@ esim
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen ruokinta onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
 FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+
+PASS Kirjaantumiseen kului aikaa =< 180 sekuntia
+FAIL Kirjaantumiseen kului aikaa  > 180 sekuntia
