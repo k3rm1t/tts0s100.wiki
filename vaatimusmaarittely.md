@@ -286,6 +286,10 @@ ohjelmiston osa-alueita/lohkoja?
 ## Riskiperustainen esi-testaussuunnitelma
 
 [Testi1](Testi1)
+[Testi2](Testi2)
+[Testi3](Testi3)
+[Testi4](Testi4)
+[Testi5](Testi5)
 
 ### Tunnistetut riskit ja testikohtee
 
