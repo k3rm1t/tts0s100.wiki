@@ -16,7 +16,7 @@ Varmistetaan että lupaamamme ruokinta-automaatti toimii (kesto 5 min)
 ### Linkit
 
   * Vaatimus: [REQID10202](https://github.com/k3rm1t/tts0s100/wiki/Ruokinta-automaatin-k%C3%A4ytt%C3%B6-1) Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia   
-  * Käyttötapaus: [UC12345](https://github.com/k3rm1t/tts0s100/wiki/Ruokinta-automaatin-k%C3%A4ytt%C3%B6-1)
+  * Käyttötapaus: [UC Ruokinta-automaatin toiminta](https://github.com/k3rm1t/tts0s100/wiki/Ruokinta-automaatin-k%C3%A4ytt%C3%B6-1)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
