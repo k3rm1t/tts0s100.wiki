@@ -29,6 +29,8 @@ Kuvitteellinen asiakas on jättänyt lemmikkinsä kotiin ja lähtenyt Turkuun. H
 2. Kirjaudutaan sisään
 3. Valitaan ruokinta
 4. Varmistetaan että ruokinta menee perille 
+5. Suljetaan yhteys
+
 
 ### Huomioitava testin aikana
 
