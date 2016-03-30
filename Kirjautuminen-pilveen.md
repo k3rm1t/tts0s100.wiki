@@ -13,7 +13,7 @@ rooli 1 esim. käsittelijä Luku- ja kirjoitusoikeudet
 rooli 2 esim. toinen järjestelmä Luku- ja kirjoitusoikeudet
 rooli 3 esim. pääkäyttäjä Kaikki oikeudet
 ## Esitiedot/ehdot
-Käyttäjällä oltava voimassaolevat pankkitunnukset. Kirjautuminen pilveen tapahtuu pankkitunnuksilla. Järjestelmä tietää käyttäjän eläimen ja käytössä olevat lisälaitteet sekä niiden käyttöhistorian. Järjestelmä on lepotilassa niin kauan kun käyttäjä aktivoi sen kirjautuessaan jolloin järjestelmä hakee tarvittavat tiedot asiakkaalle.
+Käyttäjällä oltava voimassaolevat tunnukset. Kirjautuminen pilveen tapahtuu luoduilla tunnuksilla. Järjestelmä tietää käyttäjän eläimen/eläimet ja käytössä olevat lisälaitteet sekä niiden käyttöhistorian. Järjestelmä on lepotilassa niin kauan kun käyttäjä aktivoi sen kirjautuessaan jolloin järjestelmä hakee tarvittavat tiedot asiakkaalle.
 
 ## Käyttötapauksen kuvaus
 
@@ -43,4 +43,4 @@ Käyttäjällä oltava voimassaolevat pankkitunnukset. Kirjautuminen pilveen tap
 * Asiakas saa tehtyä halutun toimenpiteen pilvessä.
 
 ## Käyttötiheys: 
-* aina kun päättää kirjautua palveluun
+* aina kun asiakas päättää kirjautua palveluun
