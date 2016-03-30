@@ -153,6 +153,14 @@ samijussinmaki :poodle:
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
 |VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
 
+* Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
+* Videoyhteys pitää pystyä muodostamaan läppärillä
+* Videoyhteys pitää pystyä muodostamaan älyluurilla
+* Video puhelu voidaan muodostaa Tablettia käyttäen
+* Asiakas pystyy ottamaan valo/still-kuvia
+* Asiakas pystyy valitsemaan kuvakulman
+* Asiakas pystyy jakamaan kuviaan Facebookiin/PetCapsule Galleriaan
+
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
