@@ -6,9 +6,9 @@
 PetCapsule on hieno idea lemmikkien hoitoon helpottavasta asiasta. Se mahdollistaa eläimen hoitamisen osittain etänä sekä mahdollisuuden nähdä eläin vaikka olet matkoilla. Tämän dokumentin tarkoituksena on kerätä C1-ryhmän ajatuksia ja idepoita tämän jo valmiiksi pitkällevietyyn yritysideaan liittyen, ja jatko jalostaa sitä parhaan kykymme mukaan. Olemme taustaltamme Kyberturvallisuus opiskelijoita, joten pyrimme tuomaan kehitysprosessiin oman mausteemme persoonamme ja sielumme muodossa. Toivomme, että kurssin lopussa ryhmällämme on käsissään laaja kokonaisuus ideoita, jotka voimme hyvillä mielin lynkata Narsulle .__________________________________________________________________________.  
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 1.A
+Dokumentin versionumero 12.C
 
 ### Materiaalin luokittelu
 
