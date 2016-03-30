@@ -39,7 +39,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjä voi kirjautua monella laitteella yhtäaikaa
 * Käyttäjä voi kirjautua eri käyttöjärjestelmillä
 * Käyttäjä voi määrittää tervehdysviestin   
-* 
+* Käyttäjä voi vaihtaa tunnustaan
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
@@ -49,6 +49,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Kapasiteettia täytyy olla tarpeeksi 1000 yhtäaikaiselle käyttäjälle
 * Kapasiteettia täytyy olla tarpeeksi 100 yhtäaikaiselle kirjautujalle
 * Rekisteröinnin onnistuessa lähetetään vahvistus viesti
+* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
