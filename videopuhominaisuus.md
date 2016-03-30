@@ -30,6 +30,7 @@ Linkkejä aiheeseen liittyviin Use-8t.
 * Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
 * Videoyhteys pitää pystyä muodostamaan läppärillä
 * Videoyhteys pitää pystyä muodostamaan älyluurilla
+* Video puhelu voidaan muodostaa Tablettia käyttäen
 * Asiakas pystyy ottamaan valo/still-kuvia
 * Asiakas pystyy valitsemaan kuvakulman
 * Asiakas pystyy jakamaan kuviaan Facebookiin/PetCapsule Galleriaan
@@ -39,6 +40,9 @@ Linkkejä aiheeseen liittyviin Use-8t.
 * Kuvan laatu pitää pysyä vakiona
 * yhteys pitää olla tietoturvallinen/luottamuksellinen
 * Yhteys ei saa katketa keskenkaiken
+* Yhteys muodostetaan uudelleen, jos se katkeaa
+* Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -49,22 +53,9 @@ Linkkejä aiheeseen liittyviin Use-8t.
 
 * Testataan kaikki kuvakulmat (yhteensä 5 kpl)
 * Tarkkaillaan kuvan laatua/signaalin vahvuutta
+* Määritetään resoluutio, joka on fiksu kaikilla laitteilla
 
 
 ### Status/Aikataulu/Roadmap
 
 * Hyvällä mallilla on tämä
-
-
-
-
-----------------------------------------------------------
-### Videopuhelu :video_camera: 
-
-  * Vaatimukset: 
-* Yhteys muodostetaan uudelleen, jos se katkeaa
-* Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa.
-* Video puhelu voidaan muodostaa pöytäkonetta käyttäen
-* Video puhelu voidaan muodostaa älyluuria käyttäen
-* Video puhelu voidaan muodostaa Tablettia käyttäen
-  * Testauksessa huomioitavaa: Määritetään resoluutio, joka on fiksu kaikilla laitteilla.
