@@ -27,29 +27,33 @@ Linkkejä aiheeseen liittyviin Use-8t.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* 
+* Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
+* Videoyhteys pitää pystyä muodostamaan läppärillä
+* Videoyhteys pitää pystyä muodostamaan älyluurilla
+* Asiakas pystyy ottamaan valo/still-kuvia
+* Asiakas pystyy valitsemaan kuvakulman
+* Asiakas pystyy jakamaan kuviaan Facebookiin/PetCapsule Galleriaan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Kuvan laatu pitää pysyä vakiona
+* yhteys pitää olla tietoturvallinen/luottamuksellinen
+* Yhteys ei saa katketa keskenkaiken
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Maksimi kuvanlaatu on super 3D-HD
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Testataan kaikki kuvakulmat (yhteensä 5 kpl)
+* Tarkkaillaan kuvan laatua/signaalin vahvuutta
 
 
 ### Status/Aikataulu/Roadmap
 
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+* Hyvällä mallilla on tämä
 
 
 
