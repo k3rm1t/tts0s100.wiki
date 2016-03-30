@@ -55,6 +55,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
+### Testitapaukset
+[Testitapaus](Testi4)
 
 ### Testauksessa huomioitavaa:
 
