@@ -2,6 +2,7 @@
 
 * Ominaisuuden vastuuhenkilö: peteKidHUB
 * Status (_**Ehdotus**_/Hyväksytty/Hylätty)
+* [Linkki aiheeseen liittyvään testitapaukseen](https://www.fluidui.com/editor/live/preview/p_HGDoIxlIzmTE2noVoKG0SHpqwdUIGbWQ.1458123158025)
 
 ### Kuvaus
 
