@@ -149,17 +149,16 @@ samijussinmaki :poodle:
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001| Videoyhteys pitää pystyä muodostamaan pöytätietokoneella | Toiminnnallinen | "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0002| Videoyhteys pitää pystyä muodostamaan läppärillä | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Videoyhteys pitää pystyä muodostamaan älyluurilla | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Video puhelu voidaan muodostaa Tablettia käyttäen | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Asiakas pystyy ottamaan valo/still-kuvia | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Asiakas pystyy valitsemaan kuvakulman | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Asiakas pystyy jakamaan kuviaan Facebookiin | Toiminnnallinen |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAT0003| Kopsaa tästä ja laita lisää! | Toiminnnallinen |  "ASAP"-tuotantotiimi | Kuka? |
 
-* Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
-* Videoyhteys pitää pystyä muodostamaan läppärillä
-* Videoyhteys pitää pystyä muodostamaan älyluurilla
-* Video puhelu voidaan muodostaa Tablettia käyttäen
-* Asiakas pystyy ottamaan valo/still-kuvia
-* Asiakas pystyy valitsemaan kuvakulman
-* Asiakas pystyy jakamaan kuviaan Facebookiin/PetCapsule Galleriaan
+ 
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
