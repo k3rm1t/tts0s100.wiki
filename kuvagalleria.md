@@ -1,24 +1,25 @@
-# Videopuhelu :video_camera: 
+# Kuvakaappaus :scissors: 
 
 * Ominaisuuden vastuuhenkilö: peteKidHUB
 * Status (_**Ehdotus**_/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen, josta hän voi tyytyväisenä kertoa eteenpäin ystävättärilleen.
+  * Asiakas pystyy videoyhteyden aikana ottaa kuvakaapauksia lemmikkinsä toilailuista, jotka on sitten helppo jakaa tuttaville ja hassujakuvia sisältäville sivustoille.
 
 
 ### Käyttötapaukset (Use Cases)
 
 Linkkejä aiheeseen liittyviin Use-8t.
 
+* Sivuaa hipaisten tätä Use-Casea, ei ollut parempaa...
 * [Use-Case - videopuhelun muodostaminen](https://github.com/k3rm1t/tts0s100/wiki/tapaus_vipuh)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan kommunikoida lemmikkini kanssa aina silloin kun haluan.
-* Ylläpitäjänä haluan turvata asiakkaan ja hänen lemmikkinsä yksityisyyden. 
+* Käyttäjänä haluan ottaa kuvakaappauksia lemmikikistäni ja jakaa ne.
+* Ylläpitäjänä haluan selailla haskimpia kuvia Hall of Famessa.
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -27,41 +28,32 @@ Linkkejä aiheeseen liittyviin Use-8t.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
-* Videoyhteys pitää pystyä muodostamaan läppärillä
-* Videoyhteys pitää pystyä muodostamaan älyluurilla
-* Video puhelu voidaan muodostaa Tablettia käyttäen
-* Asiakas pystyy ottamaan valo/still-kuvia
-* Asiakas pystyy valitsemaan kuvakulman
-* Asiakas pystyy jakamaan kuviaan Facebookiin/PetCapsule Galleriaan
+* Videopuhelun aikana on mahdollista ottaa yksittäisiä kuvia lemmikin liikkeistä
+* Videopuhelun aikana on mahdollista ottaa sarjakuvaa (8 kuvaa/sekunnissa)
+* Kuvat tallentuvat Kuva Galleriaan
+* Kuvia on helppo jakaa eteenpäin
+* Kuvia pystyy myös muokkaamaan/poistamaan
+* Poistetut kuvat säilyvät "avaruustilassa" 24 h josta ne voidaan pelastaa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kuvan laatu pitää pysyä vakiona
-* yhteys pitää olla tietoturvallinen/luottamuksellinen
-* Yhteys ei saa katketa keskenkaiken
-* Yhteys muodostetaan uudelleen, jos se katkeaa
-* Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa
+* Sarjakuvaus toiminto ei saa jumiutua
+* Kuvat tallentuvat 5 sekunnin käsittelyn jälkeen Kuva Galleriaan
+* Kuvat ovat teräviä, vaikka kohde olisi tylsä
 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Maksimi kuvanlaatu on super 3D-HD
+* Kuvilla ei ole tyytyväisyys takuuta
 
 
 ### Testauksessa huomioitavaa:
 
-* Testataan kaikki kuvakulmat (yhteensä 5 kpl)
-* Tarkkaillaan kuvan laatua/signaalin vahvuutta
-* Määritetään resoluutio, joka on fiksu kaikilla laitteilla
+* Räpsitään tarpeeksi kuvia (+30 kpl)
+* Kokeillaan muokkaus/poistaminen/palautus/jako
+* Koehenkilöiden mielipiteet
 
 
 ### Status/Aikataulu/Roadmap
 
 * Hyvällä mallilla on tämä
-
-### Kuvakaappaus :scissors:  
-
-* Videopuhelun aikana on mahdollista ottaa sarjakuvaa lemmikin liikkeistä
-* Kuvat tallentuvat PetCapsule --> Oma profiili --> Kuvagalleriaan
-* Käyttäjä voi selata,muokata,poistaa jopa jakaa kuvia
