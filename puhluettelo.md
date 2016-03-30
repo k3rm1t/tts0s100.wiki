@@ -12,8 +12,7 @@
 
 Linkkejä aiheeseen liittyviin Use-8t.
 
-* Sivuaa hipaisten tätä Use-Casea, ei ollut parempaa...
-* [Use-Case - videopuhelun muodostaminen](https://github.com/k3rm1t/tts0s100/wiki/tapaus_vipuh)
+* [Aiheeseen viittaavaa - videopuhelun muodostaminen](https://github.com/k3rm1t/tts0s100/wiki/tapaus_vipuh)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
