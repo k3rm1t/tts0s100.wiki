@@ -12,8 +12,7 @@
 
 Linkkejä aiheeseen liittyviin Use-8t.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use-Case - videopuhelun muodostaminen](https://github.com/k3rm1t/tts0s100/wiki/tapaus_vipuh)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
