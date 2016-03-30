@@ -111,19 +111,16 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
@@ -317,9 +314,6 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 ## Standardit ja lähteet
 
-  * ISTQB
-  * IPMA
-  * etc..
 
 
 
