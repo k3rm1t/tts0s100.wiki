@@ -45,7 +45,7 @@ samijussinmaki :poodle:
 
 ### Tilaaja
 
-  * NarsuMan
+  * NarsuMan ja kumppanit
   
 ### Toimittaja
 
