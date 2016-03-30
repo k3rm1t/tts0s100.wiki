@@ -1,2 +1,5 @@
 - Asiakkaana haluan että tuote toimii saumattomasti
 - Asiakkaana haluan että kissani saa parasta palvelua
+- Asiakkaana haluan että kissani saa parasta toimintaa
+- Asiakkaana haluan että kissani saa parasta ruokaa
+- Asiakkaana haluan että kissani saa parasta seuraa
