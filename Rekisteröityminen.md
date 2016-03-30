@@ -7,7 +7,7 @@
 
 ### Rekisteröityminen :recycle: 
 
-  * Appin latauksen yhteydessä käyttäjä luo itselleen PetCapsule-tilin (personalisoi käyttökoemuksen)
+  * Appin latauksen yhteydessä käyttäjä luo itselleen PetCapsule-tilin (personalisoi käyttökokemuksen)
   * Vaatimukset: Vahvistus sähköpostin pitää saapua 15 min sisällä (uudelleen lähetys ajstin), Tiedot eivät saa kadota bittiavaruuteen (varmuuskopiointi), rekisteröityminen mahdollistettava 100 yhtäaikaiselle käyttäjälle.
   * Testauksessa huomioitavaa: Pommitetaan kirjautumis palvelinta, paineistetaan vahvistus-sähköpostipalvelinta.
 
@@ -38,13 +38,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+
+* Rekisteröinnin onnistuessa lähetetään vahvistus viesti
+* Käyttäjä pystyy rekisteröitymään facebook/gmail-tunnuksilla
+* 
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Kirjautuminen ei saa kestää 10 sekuntia pidempään
+* Rekisteröityminen ei saa kestää 5 minuuttia pidempään
+* Kapasiteettia täytyy olla tarpeeksi 1000 yhtäaikaiselle käyttäjälle
+* Kapasiteettia täytyy olla tarpeeksi 100 yhtäaikaiselle kirjautujalle
 
 ### Ominaisuuteen liittyvät rajaukset
 
