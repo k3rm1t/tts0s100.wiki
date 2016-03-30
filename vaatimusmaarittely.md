@@ -51,25 +51,11 @@ samijussinmaki :poodle:
 
   * PST Corp.
   
-### Aikataulu
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-|  | ||  ||
-| | | |  | |
-| | | |  | |
-| | | |  | |
-
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 [Linkki asiakasprofiileihin](https://github.com/k3rm1t/tts0s100/wiki/asiakasprofiilit)
 
 ![](https://www.lucidchart.com/publicSegments/view/f6e732ef-6684-4f89-a6a0-fc9535e34473/image.png)
-
-
 
  
 [Sidosryhmäkartta](Stakeholdermap)
