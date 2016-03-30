@@ -2,16 +2,15 @@
 
 * Ominaisuuden vastuuhenkilö: peteKidHUB
 * Status (_**Ehdotus**_/Hyväksytty/Hylätty)
-* [Linkki aiheeseen liittyvään testitapaukseen](https://www.fluidui.com/editor/live/preview/p_HGDoIxlIzmTE2noVoKG0SHpqwdUIGbWQ.1458123158025)
 
 ### Kuvaus
 
-  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen, josta hän voi tyytyväisenä kertoa eteenpäin.
+  * Saat halutessa video-yhteyden lemmikkiisi läppärillä, Älyluurila tai Tietokoneella. Yhteys on tietoturvallinen ja varma toimivuudeltaan. Asiakas saa mielekkään ja ikimuistoisen käyttökokemuksen, josta hän voi tyytyväisenä kertoa eteenpäin ystävättärilleen.
 
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Linkkejä aiheeseen liittyviin Use-8t.
 
 * [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
@@ -19,19 +18,17 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan kommunikoida lemmikkini kanssa aina silloin kun haluan.
+* Ylläpitäjänä haluan turvata asiakkaan ja hänen lemmikkinsä yksityisyyden. 
 #3
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+(https://www.fluidui.com/editor/live/preview/p_HGDoIxlIzmTE2noVoKG0SHpqwdUIGbWQ.1458123158025)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
