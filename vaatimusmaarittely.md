@@ -169,9 +169,16 @@ samijussinmaki :poodle:
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| Kuvan laatu pitää pysyä vakiona | laatu | "ASAP"-tuotantotiimi | peteKidHUB |
+|VAL0202| yhteys pitää olla tietoturvallinen/luottamuksellinen | Tietoturva |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAL0203|Yhteys ei saa katketa keskenkaiken | Luotettavuus |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAL0203|Yhteys muodostetaan uudelleen, jos se katkeaa | Luotettavuus |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAL0203|Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa | laatu |  "ASAP"-tuotantotiimi | peteKidHUB |
+|VAL0203|Tästä lisää | Tietoturva |  "ASAP"-tuotantotiimi | Kuka? |
+|VAL0203| Tähän kans | Tietoturva |  "ASAP"-tuotantotiimi | Kuka? |
+
+* 
+* 
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
