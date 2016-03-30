@@ -47,7 +47,7 @@ Linkkejä aiheeseen liittyviin Use-8t.
 * Kuvilla ei ole tyytyväisyys takuuta
 
 ### Testitapaukset
-[Testitapaus](Testi5)
+[Kuvakaappauksen testaaminen](Testi5)
 
 ### Testauksessa huomioitavaa:
 
