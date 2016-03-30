@@ -68,32 +68,10 @@ samijussinmaki :poodle:
 
 
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
-
-## Palvelun osa-aluejako (Service Domain areas)
-
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät selaimella [käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_a1XXcuX7SxadqqqsQtxxL8gFBgc7iDZr.1457527607742)
-  * Autentikointi ?
-  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+  * Tähän ne tärkeimmät?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
@@ -152,20 +130,12 @@ ohjelmiston osa-alueita/lohkoja?
 ## Käyttötapaukset
 
 ## Riskit  (Risks)
+* Tuotanto ryhmän jäsenet sairastuvat
+* Särjemme GitHubin
+* Luemme ohjeet liian nopeasti
+ 
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * Ohjelma kaatuu
-   * Yhteydenmuodostaminen ei onnistu
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-## Yleiset vaatimukset (Functional Requirements)
+## Yleiset vaatimukset (Functional Requirements) Tänne ne kaikki vaatimukset, kiitos!
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
@@ -198,13 +168,8 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Käytettävyys
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
-
-# Käyttöliittymä prototyyppi
+# Käyttöliittymä prototyyppit tännekin kans mokkeja jos haluutte!
 
 
 ### Prototyypin esittely
