@@ -12,7 +12,6 @@
 
 Linkkejä aiheeseen liittyviin Use-8t.
 
-* Sivuaa hipaisten tätä Use-Casea, ei ollut parempaa...
 * [Hyödyllisiä linkkejä - videopuhelun muodostaminen](https://github.com/k3rm1t/tts0s100/wiki/tapaus_vipuh)
 
 
