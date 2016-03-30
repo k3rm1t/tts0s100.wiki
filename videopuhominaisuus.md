@@ -48,6 +48,9 @@ Linkkejä aiheeseen liittyviin Use-8t.
 
 * Maksimi kuvanlaatu on super 3D-HD
 
+### Testitapaukset
+
+[Videopuhelun testaus](https://github.com/k3rm1t/tts0s100/wiki/Testi1)
 
 ### Testauksessa huomioitavaa:
 
