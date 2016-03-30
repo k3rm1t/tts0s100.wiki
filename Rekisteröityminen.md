@@ -22,11 +22,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-
-
-
-
-
 * Asiakkaana haluan ottaa yhteyttä palveluun koska haluan.
 * Asiakkaana haluan käyttää palvelua windows-laitteilla.
 * Asiakkaana haluan käyttää palvelua Linux-laitteilla.
@@ -38,9 +33,12 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-
-* Rekisteröinnin onnistuessa lähetetään vahvistus viesti
 * Käyttäjä pystyy rekisteröitymään facebook/gmail-tunnuksilla
+* Käyttäjä voi vaihtaa salasanan
+* Salasanan vaihtuessa ei tarvitse kirjautua uudelleen
+* Käyttäjä voi kirjautua monella laitteella yhtäaikaa
+* Käyttäjä voi kirjautua eri käyttöjärjestelmillä
+* Käyttäjä voi määrittää tervehdysviestin   
 * 
 
 
@@ -50,6 +48,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Rekisteröityminen ei saa kestää 5 minuuttia pidempään
 * Kapasiteettia täytyy olla tarpeeksi 1000 yhtäaikaiselle käyttäjälle
 * Kapasiteettia täytyy olla tarpeeksi 100 yhtäaikaiselle kirjautujalle
+* Rekisteröinnin onnistuessa lähetetään vahvistus viesti
 
 ### Ominaisuuteen liittyvät rajaukset
 
