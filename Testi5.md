@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCIDkuvakaappaus
+### Testitapaus ID  : Kuvakaappaus
 
   * Testitapauksen suunnittelija:k3rm1t
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
