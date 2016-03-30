@@ -1,4 +1,4 @@
-### Testitapaus ID  : Videopuhelun muodostamine3n
+### Testitapaus ID  : Videopuhelun muodostaminen
 
   * Testitapauksen suunnittelija: peteKidHUB
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
