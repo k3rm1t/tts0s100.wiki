@@ -2,4 +2,4 @@
 ## Sofware Design and Testing
 ### [vaatimusmaarittely](vaatimusmaarittely)
 School project locates here!![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
-* Pet capsule
+* Tämä on Pet Capsule - Tutustu vaatimusmäärittelyyn!
