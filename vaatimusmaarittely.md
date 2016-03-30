@@ -31,7 +31,7 @@ samijussinmaki :poodle:
   * Mihin se liittyy? 
      * Avainsanoja: Pet, Capsule, Vaatimusmäärittely, Palvelumuotoilu, Kermit
   * Tärkeätä tietää
-     * Tänne Deatlineja yms.
+     * Ensimmäinen palautus 6.4.2016 | Deathline 13.4.2016 !!!
   * Oleellista lukijalle ?
      * Käyttö kielletty muilta Kyberiläisiltä!!! Sekä kailta muilta ilman lupaa...
 
