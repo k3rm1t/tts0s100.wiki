@@ -108,13 +108,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 
-
-## Tärkeimmät piirteet/ominaisuudet (Features)
-
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
 ## Ominaisuudet :game_die: 
 
 [Rekisteröityminen](Rekisteröityminen)
@@ -161,7 +154,8 @@ ohjelmiston osa-alueita/lohkoja?
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+   * Ohjelma kaatuu
+   * Yhteydenmuodostaminen ei onnistu
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
