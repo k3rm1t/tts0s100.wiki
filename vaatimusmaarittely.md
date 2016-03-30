@@ -23,10 +23,6 @@ k3rm1t the :frog:
 peteKidHUB :dolphin:  
 
 samijussinmaki :poodle:
-## Sisältö
-
-Sisällysluettelo ?
-
 
 ## Johdatus
 
