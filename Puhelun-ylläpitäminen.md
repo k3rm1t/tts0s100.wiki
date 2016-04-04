@@ -31,8 +31,8 @@ Käyttötapauksen kuvaus
 
 
 ### Poikkeukset
-* 
-* 
+* Ei yhteyttä
+* Palvelua päivitetään
 
 ## Lopputulos
 * Asiakas saa yhteyden
