@@ -4,3 +4,8 @@
 - Asiakkaana haluan että kissani saa parasta ruokaa
 - Asiakkaana haluan että kissani saa parasta seuraa
 - Asiakkaana haluan että kissani tuntee itsensä huomioiduksi
+- Asiakkaana haluan että ohjelmistoni toimii iPadillä
+- Asiakkaana haluan että ohjelmistoni toimii iPhonella
+- Asiakkaana haluan että ohjelmistoni toimii iMacillä
+- Asiakkaana haluan että ohjelmistoni toimii Linuxilla
+- Asiakkaana haluan että ohjelmistoni toimii kaikilla Windowsin versioilla
