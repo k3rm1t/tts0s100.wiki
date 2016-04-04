@@ -3,3 +3,4 @@
 - Asiakkaana haluan että kissani saa parasta toimintaa
 - Asiakkaana haluan että kissani saa parasta ruokaa
 - Asiakkaana haluan että kissani saa parasta seuraa
+- Asiakkaana haluan että kissani tuntee itsensä huomioiduksi
