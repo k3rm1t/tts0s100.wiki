@@ -63,16 +63,16 @@ samijussinmaki :poodle:
 
 
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku Tuoteostetaan marketista Vihreä paitaisen miehen näkökulmasta
 
 [Tapaus: Tuote ostetaan marketista](tapaus_market)
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku videopuhelu Vihreä paitaisen miehen näkökulmasta
 
 [Tapaus: Videopuhelu](tapaus_vipuh)
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku lisälaitteen etähallinnasta Tyttelin näkökulmasta
 
 [Tapaus: Lisälaitteen etähallinta](lisalaite_eta)
 
