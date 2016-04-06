@@ -52,7 +52,8 @@ samijussinmaki :poodle:
   * PST Corp.
   
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
+### Kuvan henkilöt on koordinoitu oheiseen asiakasprofilli-välilehdelle! 
 [Linkki asiakasprofiileihin](https://github.com/k3rm1t/tts0s100/wiki/asiakasprofiilit)
 
 ![](https://www.lucidchart.com/publicSegments/view/f6e732ef-6684-4f89-a6a0-fc9535e34473/image.png)
