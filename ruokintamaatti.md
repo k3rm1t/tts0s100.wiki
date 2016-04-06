@@ -29,13 +29,13 @@
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](Kirjautuminen pilveen)
+* [Use Case ](Ruokinta automaatin käyttö 1)
 
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Asiakkaana haluan ottaa yhteyttä palveluun koska haluan.
+* Asiakkaana haluan ruokkia lemmikkini etänä
 * Asiakkaana haluan käyttää palvelua windows-laitteilla.
 * Asiakkaana haluan käyttää palvelua Linux-laitteilla.
 
