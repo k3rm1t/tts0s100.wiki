@@ -4,9 +4,9 @@
 
 [Tytteli](profiili2)
 
-[profiili 3](profiili3)
+[Ylläpitäjä timangilla](profiili3)
 
-[profiili 4](profiili4)
+[FallOut mies](profiili4)
 
 [profiili 5](profiili5)
 
