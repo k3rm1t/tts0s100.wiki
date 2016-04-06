@@ -1,8 +1,8 @@
 # Asiakasprofiilit
 
-[profiili 1](profiili1)
+[Vihreä paitainen mies](profiili1)
 
-[profiili 2](profiili2)
+[Tytteli](profiili2)
 
 [profiili 3](profiili3)
 
