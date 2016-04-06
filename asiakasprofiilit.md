@@ -16,4 +16,4 @@
 
 [profiili 8](profiili8)
 
-[profiili 9](profiili9)
+[Neulova mummo](profiili9)
