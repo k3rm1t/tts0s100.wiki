@@ -4,6 +4,13 @@
   * Testitapauksen hyväksyjä: Tarhytti, NarsuMan
   * Luontipvm : 23.03.2016
 
+### Tässä testitapauksessa tutkaillaan seuraavia vaatimuksia:
+* Videoyhteys pitää pystyä muodostamaan pöytätietokoneella
+* Asiakas pystyy ottamaan valo/still-kuvia
+* Asiakas pystyy valitsemaan kuvakulman
+* Asiakas pystyy ottamaan valo/still-kuvia
+* Asiakas pystyy valitsemaan kuvakulman
+* Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa
 
 ### Testin kuvaus
 
