@@ -4,9 +4,7 @@
   * Vaatimukset: Muonamaatti ei saa jumittua (stright yhteys tukee, jos näin käy), Yhteys muodostetaan uudelleen jos se katkeaa keskenkaiken.
   * Testauksessa huomioitavaa: Automaattia koekäytetään 20 eri taloudessa.
 
-[FluidUI linkki](https://www.fluidui.com/editor/live/preview/p_oldudIr1b5oiQlZPVA0TmnGS0iveHg25.1458126350270)
 
-![](https://github.com/k3rm1t/tts0s100/blob/master/petcapsuleSami.PNG)
 
 ### Testitapaus
 [Testitapaus(Ruokinta-automaatin etäohjaus)](Testi2)
@@ -42,36 +40,35 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 
-![rekisteröityminen](https://raw.githubusercontent.com/k3rm1t/tts0s100/master/Capture.PNG)
+[FluidUI linkki](https://www.fluidui.com/editor/live/preview/p_oldudIr1b5oiQlZPVA0TmnGS0iveHg25.1458126350270)
+
+![](https://github.com/k3rm1t/tts0s100/blob/master/petcapsuleSami.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä pystyy rekisteröitymään facebook/gmail-tunnuksilla
-* Käyttäjä voi vaihtaa salasanan
-* Salasanan vaihtuessa ei tarvitse kirjautua uudelleen
-* Käyttäjä voi kirjautua monella laitteella yhtäaikaa
-* Käyttäjä voi kirjautua eri käyttöjärjestelmillä
-* Käyttäjä voi määrittää tervehdysviestin   
-* Käyttäjä voi vaihtaa tunnustaan
+* Käyttäjä pystyy ruokkimaan lemmikin älypuhelimella
+* Käyttäjä voi asettaa rajoituksia ruokinnalle
+* Täytyy toimia windows-laitteilla
+* Täytyy toimia UNIX- laitteilla
+
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kirjautuminen ei saa kestää 10 sekuntia pidempään
-* Rekisteröityminen ei saa kestää 5 minuuttia pidempään
+* ruokinnan epäonnistuessa omistajan täytyy saada siitä tieto
+* Ruokinnan onnistuessa vahvistus viesti omistajalle
 * Kapasiteettia täytyy olla tarpeeksi 1000 yhtäaikaiselle käyttäjälle
-* Kapasiteettia täytyy olla tarpeeksi 100 yhtäaikaiselle kirjautujalle
-* Rekisteröinnin onnistuessa lähetetään vahvistus viesti
-* 
+
+ 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Ruokinnan toimittava ulkomailta
 
 ### Testitapaukset
-[Testitapaus 1(Käyttöönotto)](Testi4)
+[Testitapaus 1()](Testi2)
 
-[Testitapaus 2(Rekisteröityminen)](Testi6)
+
 
 ### Testauksessa huomioitavaa:
 
