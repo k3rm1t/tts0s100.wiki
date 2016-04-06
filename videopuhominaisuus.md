@@ -37,10 +37,10 @@ Linkkejä aiheeseen liittyviin Use-8t.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kuvan laatu pitää pysyä vakiona
+* Kuvan laatu pitää pysyä vakiona 100x100
 * yhteys pitää olla tietoturvallinen/luottamuksellinen
 * Yhteys ei saa katketa keskenkaiken
-* Yhteys muodostetaan uudelleen, jos se katkeaa
+* Yhteys muodostetaan automaattisesti uudelleen, jos se katkeaa
 * Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa
 * Maksimi kuvanlaatu on super 3D-HD
 
