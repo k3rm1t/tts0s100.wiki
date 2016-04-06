@@ -12,8 +12,8 @@
 
 [Viiksekäs mies](profiili6)
 
-[profiili 7](profiili7)
+[Sad Frog](profiili7)
 
-[profiili 8](profiili8)
+[Naikkonen hammassäryllä](profiili8)
 
 [Neulova mummo](profiili9)
