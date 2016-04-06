@@ -8,9 +8,9 @@
 
 [FallOut mies](profiili4)
 
-[profiili 5](profiili5)
+[Dollari Lady](profiili5)
 
-[profiili 6](profiili6)
+[Viiksekäs mies](profiili6)
 
 [profiili 7](profiili7)
 
