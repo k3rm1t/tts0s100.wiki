@@ -42,11 +42,11 @@ Linkkejä aiheeseen liittyviin Use-8t.
 * Yhteys ei saa katketa keskenkaiken
 * Yhteys muodostetaan uudelleen, jos se katkeaa
 * Yhteys alkaa heikolla resoluutiolla ja paranee 20 sekunnissa
-
+* Maksimi kuvanlaatu on super 3D-HD
 
 ### Ominaisuuteen liittyvät rajaukset
+* Video yhteyttä ei voida käyttää Kiinassa tai P-Koreassa turvallisuus syistä
 
-* Maksimi kuvanlaatu on super 3D-HD
 
 ### Testitapaukset
 
