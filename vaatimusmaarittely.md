@@ -61,31 +61,20 @@ samijussinmaki :poodle:
  
 [Sidosryhmäkartta](Stakeholdermap)
 
-[Tapaus: Tuote ostetaan marketista](tapaus_market)
 
-[Tapaus: Videopuhelu](tapaus_vipuh)
-
-[Tapaus: Lisälaitteen etähallinta](lisalaite_eta)
-
-
-
-
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-  * Tähän ne tärkeimmät?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-
+[Tapaus: Tuote ostetaan marketista](tapaus_market)
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-
+[Tapaus: Videopuhelu](tapaus_vipuh)
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-
+[Tapaus: Lisälaitteen etähallinta](lisalaite_eta)
 
 ## Ominaisuudet :game_die: 
 
