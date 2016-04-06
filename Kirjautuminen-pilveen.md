@@ -2,7 +2,7 @@ KÄYTTÖTAPAUKSEN NIMI
 ## Kirjautuminen pilveen
 
 Käyttäjä kirjautuu pilvipalveluun tarkistelemaan tietoja
-![]https://www.lucidchart.com/publicSegments/view/4249f840-3dcb-45f0-8b39-c7b5b9654594/image.png)
+![](https://www.lucidchart.com/publicSegments/view/4249f840-3dcb-45f0-8b39-c7b5b9654594/image.png)
 
 Laatijan nimi: k3rm1t
 Päiväys: 02.03.16 / Versio 1.0
