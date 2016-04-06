@@ -1,4 +1,4 @@
- # Ominaisuus Ruokinta-auotomaatti :hamburger: 
+# Ominaisuus Ruokinta-auotomaatti :hamburger: 
 
   * Älylaitteen sovelluksella voidaan ruokkia Miisu tai Murre etänä.
   * Vaatimukset: Muonamaatti ei saa jumittua (stright yhteys tukee, jos näin käy), Yhteys muodostetaan uudelleen jos se katkeaa keskenkaiken.
@@ -18,11 +18,11 @@
 
 ### Kuvaus
 
-### Rekisteröityminen :recycle: 
+### Ruokinta-automaatti :recycle: 
 
-  * Appin latauksen yhteydessä käyttäjä luo itselleen PetCapsule-tilin (personalisoi käyttökokemuksen)
+  * Ruokinta-automaatio mahdollistaa ruokinnan etänä
   * Vaatimukset: Vahvistus sähköpostin pitää saapua 15 min sisällä (uudelleen lähetys ajstin), Tiedot eivät saa kadota bittiavaruuteen (varmuuskopiointi), rekisteröityminen mahdollistettava 100 yhtäaikaiselle käyttäjälle.
-  * Testauksessa huomioitavaa: Pommitetaan kirjautumis palvelinta, paineistetaan vahvistus-sähköpostipalvelinta.
+  * Testauksessa huomioitavaa: 
 
 
 ### Käyttötapaukset (Use Cases)
