@@ -1,4 +1,4 @@
-### Ruokintamaatin etäohjaus :hamburger: 
+ # Ominaisuus Ruokinta-auotomaatti :hamburger: 
 
   * Älylaitteen sovelluksella voidaan ruokkia Miisu tai Murre etänä.
   * Vaatimukset: Muonamaatti ei saa jumittua (stright yhteys tukee, jos näin käy), Yhteys muodostetaan uudelleen jos se katkeaa keskenkaiken.
@@ -11,7 +11,7 @@
 ### Testitapaus
 [Testitapaus(Ruokinta-automaatin etäohjaus)](Testi2)
 
-# Ominaisuus Rekisteröityminen
+
 
 * Ominaisuuden vastuuhenkilö: k3rm1t
 * Status (_**Ehdotus**_/Hyväksytty/Hylätty)
